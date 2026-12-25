@@ -1,0 +1,14 @@
+// Butin des coffres des structures (structures.rs) : `rolls` tirages parmi (objet, min, max).
+// ruin_N : ruines du biome N (une salle cachée tire deux fois) ; dungeon_N : coffres du donjon du biome N.
+{
+    "ruin_0": (rolls: 3, items: [("copper_bar", 2, 5), ("tin_bar", 2, 4), ("torch", 4, 8), ("larva_jelly", 2, 4), ("bulb_seed", 1, 3), ("ancient_coin", 3, 8), ("bomb", 1, 3), ("ember_egg", 1, 1)]),
+    "ruin_1": (rolls: 3, items: [("fungite_bar", 2, 4), ("iron_bar", 2, 4), ("spore_cap", 2, 4), ("moon_cap_seed", 1, 3), ("ancient_coin", 5, 12), ("powder_shot", 10, 20), ("amber", 1, 2), ("mole_egg", 1, 1)]),
+    "ruin_2": (rolls: 3, items: [("azurite_bar", 2, 4), ("silver_bar", 2, 4), ("frost_berry_seed", 1, 3), ("crystal_trout", 1, 2), ("ancient_coin", 8, 16), ("emerald", 1, 2), ("bomb", 2, 4), ("bat_egg", 1, 1)]),
+    "ruin_3": (rolls: 3, items: [("magmite_bar", 2, 4), ("cobalt_bar", 2, 4), ("ember_pepper_seed", 1, 3), ("ancient_coin", 10, 20), ("sapphire", 1, 2), ("big_bomb", 1, 2), ("golem_egg", 1, 1)]),
+    "ruin_4": (rolls: 3, items: [("spectrite_bar", 2, 4), ("orichalcum_bar", 2, 4), ("ghost_bloom_seed", 1, 3), ("ancient_coin", 12, 25), ("ruby", 1, 2), ("forget_orb", 1, 1), ("bunny_egg", 1, 1)]),
+    "dungeon_0": (rolls: 4, items: [("bronze_bar", 4, 8), ("gold_ring", 1, 1), ("leather_bag", 1, 1), ("ancient_coin", 15, 30), ("amber", 2, 4), ("copper_spear", 1, 1)]),
+    "dungeon_1": (rolls: 4, items: [("fungal_steel_bar", 4, 8), ("emerald_ring", 1, 1), ("wisp_tome", 1, 1), ("ancient_coin", 20, 40), ("emerald", 2, 4), ("copper_hammer", 1, 1)]),
+    "dungeon_2": (rolls: 4, items: [("blue_silver_bar", 4, 8), ("sapphire_necklace", 1, 1), ("crystal_lantern", 1, 1), ("ancient_coin", 25, 50), ("sapphire", 2, 4), ("azurite_spear", 1, 1)]),
+    "dungeon_3": (rolls: 4, items: [("ember_steel_bar", 4, 8), ("ruby_ring", 1, 1), ("ember_musket", 1, 1), ("ancient_coin", 30, 60), ("ruby", 2, 4), ("magmite_hammer", 1, 1)]),
+    "dungeon_4": (rolls: 4, items: [("spectral_alloy_bar", 4, 8), ("amethyst_ring", 1, 1), ("spectral_grimoire", 1, 1), ("ancient_coin", 40, 80), ("amethyst", 2, 4), ("guardian_bag", 1, 1)]),
+}

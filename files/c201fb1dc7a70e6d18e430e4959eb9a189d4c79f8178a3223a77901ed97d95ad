@@ -1,0 +1,32 @@
+// Capacités spéciales des armes (Maj gauche). `category` : la catégorie d'arme qui peut la porter ; chaque arme
+// a la sienne (tirée de son id), la forge des capacités en tire une autre de la même catégorie.
+// `effect` : ce qu'elle fait (voir src/abilities.rs) ; `cooldown` en secondes ; `power` : multiplicateur des
+// dégâts (ou du soin) de l'arme.
+[
+    (id: "whirlwind", name: "Tourbillon", description: "Tu tournes sur toi-même 2,5 s en frappant tout autour.",
+     category: Melee, effect: Whirlwind, cooldown: 12.0, power: 1.0),
+    (id: "shockwave", name: "Onde de choc", description: "Une onde frappe en cône devant toi.",
+     category: Melee, effect: Shockwave, cooldown: 8.0, power: 1.8),
+    (id: "slam", name: "Frappe sismique", description: "Tu frappes le sol : tout autour est blessé et ralenti.",
+     category: Melee, effect: Slam, cooldown: 10.0, power: 1.4),
+    (id: "arrow_rain", name: "Pluie de flèches", description: "Trois vagues de flèches tombent sur le curseur.",
+     category: Ranged, effect: ArrowRain, cooldown: 12.0, power: 2.0),
+    (id: "pierce", name: "Trait perçant", description: "Un trait traverse tous les ennemis alignés.",
+     category: Ranged, effect: Pierce, cooldown: 8.0, power: 2.5),
+    (id: "volley", name: "Salve", description: "Sept tirs en éventail.",
+     category: Ranged, effect: Volley, cooldown: 9.0, power: 0.9),
+    (id: "frost_nova", name: "Nova de givre", description: "Le givre blesse et ralentit tout autour de toi.",
+     category: Magic, effect: FrostNova, cooldown: 11.0, power: 1.3),
+    (id: "meteor", name: "Météore", description: "Un météore s'écrase sur le curseur une seconde plus tard.",
+     category: Magic, effect: Meteor, cooldown: 14.0, power: 3.0),
+    (id: "chain_lightning", name: "Chaîne d'éclairs", description: "Un éclair saute sur cinq ennemis proches du curseur.",
+     category: Magic, effect: ChainLightning, cooldown: 9.0, power: 1.5),
+    (id: "rally", name: "Ralliement", description: "Tes créatures repartent à neuf (durée et coups).",
+     category: Summon, effect: Rally, cooldown: 20.0, power: 1.0),
+    (id: "horde", name: "Horde", description: "Deux créatures de plus, d'un coup.",
+     category: Summon, effect: Horde, cooldown: 25.0, power: 1.0),
+    (id: "sanctuary", name: "Sanctuaire", description: "Un grand soin autour de toi.",
+     category: Heal, effect: Sanctuary, cooldown: 15.0, power: 2.5),
+    (id: "divine_shield", name: "Égide", description: "Toi et tes alliés proches prenez deux fois moins de dégâts 5 s.",
+     category: Heal, effect: DivineShield, cooldown: 20.0, power: 1.0),
+]

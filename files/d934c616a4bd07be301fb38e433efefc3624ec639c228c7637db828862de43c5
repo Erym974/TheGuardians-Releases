@@ -1,0 +1,136 @@
+// Objectifs et quêtes (src/quests.rs). Les titres sont dans les fichiers de langue : quest.<id> (et quest.<id>.lore
+// pour les quêtes de boss).
+// Étapes : Obtain(objet, n) : obtenir n fois l'objet (ce qu'on a sur soi compte) ; Place(objet) : un exemplaire posé
+// à côté de soi ; Deed(compétence, n, xp) : n actions de la compétence, chacune rapportant xp ; FindArena(k) : entrer
+// dans l'arène du boss n° k ; Defeat(k) : le boss n° k vaincu dans le monde.
+(
+    // Suite principale, dans l'ordre : le tutoriel jusqu'au premier boss, puis une quête par boss.
+    main: [
+        (id: "gather_logs", steps: [Obtain("log", 8)]),
+        (id: "craft_workbench", steps: [Obtain("workbench", 1)]),
+        (id: "place_workbench", steps: [Place("workbench")]),
+        (id: "craft_torches", steps: [Obtain("torch", 2)]),
+        (id: "place_torch", steps: [Place("torch")]),
+        (id: "craft_wooden_pickaxe", steps: [Obtain("wooden_pickaxe", 1)]),
+        (id: "gather_stone", steps: [Obtain("stone", 15)]),
+        (id: "craft_furnace", steps: [Obtain("furnace", 1)]),
+        (id: "place_furnace", steps: [Place("furnace")]),
+        (id: "smelt_copper", steps: [Obtain("copper_bar", 4)]),
+        (id: "bake_bricks", steps: [Obtain("brick", 6)]),
+        (id: "find_tin", steps: [Obtain("tin_ore", 4)]),
+        (id: "craft_smelter", steps: [Obtain("smelter", 1)]),
+        (id: "place_smelter", steps: [Place("smelter")]),
+        (id: "make_bronze", steps: [Obtain("bronze_bar", 4)]),
+        (id: "craft_pickaxe", steps: [Obtain("copper_pickaxe", 1)]),
+        (id: "craft_sword", steps: [Obtain("copper_sword", 1)]),
+        (id: "gather_jelly", steps: [Obtain("larva_jelly", 5)]),
+        (id: "find_shards", steps: [Obtain("guardian_shard", 5)]),
+        (id: "craft_prospecting_bench", steps: [Obtain("prospecting_bench", 1)]),
+        (id: "place_prospecting_bench", steps: [Place("prospecting_bench")]),
+        (id: "craft_arena_scanner", steps: [Obtain("worm_scanner", 1)]),
+        (id: "boss_worm", boss: Some(0), steps: [Obtain("worm_bait", 1), FindArena(0), Defeat(0)]),
+        (id: "boss_mother_spore", boss: Some(1), steps: [Obtain("spore_offering", 1), FindArena(1), Defeat(1)]),
+        (id: "boss_hydra", boss: Some(2), steps: [Obtain("prism_lure", 1), FindArena(2), Defeat(2)]),
+        (id: "boss_colossus", boss: Some(3), steps: [Obtain("forge_ember", 1), FindArena(3), Defeat(3)]),
+        (id: "boss_spectral_king", boss: Some(4), steps: [Obtain("crypt_seal", 1), FindArena(4), Defeat(4)]),
+        (id: "boss_heart", boss: Some(5), steps: [Obtain("core_key", 1), FindArena(5), Defeat(5)]),
+    ],
+    // Quêtes de métier : 5 par compétence, de plus en plus dures (elles suivent les biomes). Chacune finie rapporte
+    // de quoi passer un niveau de sa compétence.
+    trades: [
+        (Mining, [
+            (id: "mining_1", goal: Obtain("copper_ore", 30), xp: 20, items: [("amber", 3)]),
+            (id: "mining_2", goal: Obtain("tin_ore", 30), xp: 40, items: [("emerald", 3)]),
+            (id: "mining_3", goal: Obtain("iron_ore", 40), xp: 80, items: [("sapphire", 3)]),
+            (id: "mining_4", goal: Obtain("silver_ore", 40), xp: 150, items: [("ruby", 3)]),
+            (id: "mining_5", goal: Obtain("cobalt_ore", 50), xp: 300, items: [("amethyst", 3)]),
+        ]),
+        (Melee, [
+            (id: "melee_1", goal: Deed(Melee, 300, 1.0), xp: 60, items: [("small_health_potion", 3)]),
+            (id: "melee_2", goal: Deed(Melee, 1500, 1.0), xp: 300, items: [("small_health_potion", 5)]),
+            (id: "melee_3", goal: Deed(Melee, 5000, 1.0), xp: 1000, items: [("medium_health_potion", 3)]),
+            (id: "melee_4", goal: Deed(Melee, 12000, 1.0), xp: 2400, items: [("medium_health_potion", 5)]),
+            (id: "melee_5", goal: Deed(Melee, 30000, 1.0), xp: 6000, items: [("large_health_potion", 3)]),
+        ]),
+        (Ranged, [
+            (id: "ranged_1", goal: Deed(Ranged, 200, 1.0), xp: 40, items: [("arrow", 30)]),
+            (id: "ranged_2", goal: Deed(Ranged, 1000, 1.0), xp: 200, items: [("arrow", 60)]),
+            (id: "ranged_3", goal: Deed(Ranged, 4000, 1.0), xp: 800, items: [("poison_arrow", 30)]),
+            (id: "ranged_4", goal: Deed(Ranged, 10000, 1.0), xp: 2000, items: [("fire_arrow", 30)]),
+            (id: "ranged_5", goal: Deed(Ranged, 25000, 1.0), xp: 5000, items: [("fire_arrow", 60)]),
+        ]),
+        (Magic, [
+            (id: "magic_1", goal: Deed(Magic, 200, 1.0), xp: 40, items: [("small_mana_potion", 3)]),
+            (id: "magic_2", goal: Deed(Magic, 1000, 1.0), xp: 200, items: [("small_mana_potion", 5)]),
+            (id: "magic_3", goal: Deed(Magic, 4000, 1.0), xp: 800, items: [("medium_mana_potion", 3)]),
+            (id: "magic_4", goal: Deed(Magic, 10000, 1.0), xp: 2000, items: [("medium_mana_potion", 5)]),
+            (id: "magic_5", goal: Deed(Magic, 25000, 1.0), xp: 5000, items: [("large_mana_potion", 3)]),
+        ]),
+        (Vitality, [
+            (id: "vitality_1", goal: Deed(Vitality, 200, 1.0), xp: 40, items: [("meat_stew", 2)]),
+            (id: "vitality_2", goal: Deed(Vitality, 1000, 1.0), xp: 200, items: [("omelette", 3)]),
+            (id: "vitality_3", goal: Deed(Vitality, 3000, 1.0), xp: 600, items: [("carrot_soup", 3)]),
+            (id: "vitality_4", goal: Deed(Vitality, 8000, 1.0), xp: 1600, items: [("fish_stew", 3)]),
+            (id: "vitality_5", goal: Deed(Vitality, 20000, 1.0), xp: 4000, items: [("spectral_broth", 3)]),
+        ]),
+        // 5 xp par objet fabriqué (établi, fonderie, alambic…).
+        (Crafting, [
+            (id: "crafting_1", goal: Deed(Crafting, 10, 5.0), xp: 10, items: [("copper_bar", 10)]),
+            (id: "crafting_2", goal: Deed(Crafting, 40, 5.0), xp: 40, items: [("tin_bar", 10)]),
+            (id: "crafting_3", goal: Deed(Crafting, 100, 5.0), xp: 100, items: [("iron_bar", 10)]),
+            (id: "crafting_4", goal: Deed(Crafting, 250, 5.0), xp: 250, items: [("silver_bar", 10)]),
+            (id: "crafting_5", goal: Deed(Crafting, 500, 5.0), xp: 500, items: [("cobalt_bar", 10)]),
+        ]),
+        // 5 xp par plat cuisiné à la marmite.
+        (Cooking, [
+            (id: "cooking_1", goal: Deed(Cooking, 3, 5.0), xp: 5, items: [("raw_meat", 5)]),
+            (id: "cooking_2", goal: Deed(Cooking, 10, 5.0), xp: 10, items: [("chicken_egg", 5)]),
+            (id: "cooking_3", goal: Deed(Cooking, 25, 5.0), xp: 25, items: [("carrot", 10)]),
+            (id: "cooking_4", goal: Deed(Cooking, 60, 5.0), xp: 60, items: [("tomato", 10)]),
+            (id: "cooking_5", goal: Deed(Cooking, 120, 5.0), xp: 120, items: [("spectral_ray", 3)]),
+        ]),
+        // 0,5 xp par tuile parcourue.
+        (Running, [
+            (id: "running_1", goal: Deed(Running, 500, 0.5), xp: 50, items: [("torch", 20)]),
+            (id: "running_2", goal: Deed(Running, 2000, 0.5), xp: 200, items: [("torch", 40)]),
+            (id: "running_3", goal: Deed(Running, 6000, 0.5), xp: 600, items: [("rail", 30)]),
+            (id: "running_4", goal: Deed(Running, 15000, 0.5), xp: 1500, items: [("rail", 60)]),
+            (id: "running_5", goal: Deed(Running, 40000, 0.5), xp: 4000, items: [("minecart", 1)]),
+        ]),
+        (Gardening, [
+            (id: "gardening_1", goal: Obtain("earth_bulb", 10), xp: 20, items: [("moon_cap_seed", 5)]),
+            (id: "gardening_2", goal: Obtain("moon_cap", 15), xp: 30, items: [("frost_berry_seed", 5)]),
+            (id: "gardening_3", goal: Obtain("frost_berry", 20), xp: 40, items: [("ember_pepper_seed", 5)]),
+            (id: "gardening_4", goal: Obtain("ember_pepper", 25), xp: 50, items: [("ghost_bloom_seed", 5)]),
+            (id: "gardening_5", goal: Obtain("ghost_bloom", 30), xp: 60, items: [("tomato_seed", 10)]),
+        ]),
+        (Fishing, [
+            (id: "fishing_1", goal: Obtain("gallery_gudgeon", 5), xp: 10, items: [("fish_stew", 2)]),
+            (id: "fishing_2", goal: Obtain("fungal_eel", 8), xp: 15, items: [("fish_stew", 3)]),
+            (id: "fishing_3", goal: Obtain("crystal_trout", 10), xp: 20, items: [("fish_stew", 4)]),
+            (id: "fishing_4", goal: Obtain("ember_fish", 12), xp: 25, items: [("fish_stew", 5)]),
+            (id: "fishing_5", goal: Obtain("spectral_ray", 15), xp: 30, items: [("fish_stew", 6)]),
+        ]),
+        (Summoning, [
+            (id: "summoning_1", goal: Deed(Summoning, 200, 1.0), xp: 40, items: [("pet_treat", 5)]),
+            (id: "summoning_2", goal: Deed(Summoning, 1000, 1.0), xp: 200, items: [("pet_treat", 10)]),
+            (id: "summoning_3", goal: Deed(Summoning, 4000, 1.0), xp: 800, items: [("golden_treat", 2)]),
+            (id: "summoning_4", goal: Deed(Summoning, 10000, 1.0), xp: 2000, items: [("golden_treat", 4)]),
+            (id: "summoning_5", goal: Deed(Summoning, 25000, 1.0), xp: 5000, items: [("golden_treat", 6)]),
+        ]),
+        (Explosives, [
+            (id: "explosives_1", goal: Deed(Explosives, 200, 1.0), xp: 40, items: [("bomb", 5)]),
+            (id: "explosives_2", goal: Deed(Explosives, 1000, 1.0), xp: 200, items: [("bomb", 10)]),
+            (id: "explosives_3", goal: Deed(Explosives, 4000, 1.0), xp: 800, items: [("bomb", 20)]),
+            (id: "explosives_4", goal: Deed(Explosives, 10000, 1.0), xp: 2000, items: [("big_bomb", 5)]),
+            (id: "explosives_5", goal: Deed(Explosives, 25000, 1.0), xp: 5000, items: [("big_bomb", 10)]),
+        ]),
+        (Healing, [
+            (id: "healing_1", goal: Deed(Healing, 100, 1.0), xp: 20, items: [("small_health_potion", 3)]),
+            (id: "healing_2", goal: Deed(Healing, 500, 1.0), xp: 100, items: [("small_health_potion", 5)]),
+            (id: "healing_3", goal: Deed(Healing, 2000, 1.0), xp: 400, items: [("medium_health_potion", 3)]),
+            (id: "healing_4", goal: Deed(Healing, 6000, 1.0), xp: 1200, items: [("medium_health_potion", 5)]),
+            (id: "healing_5", goal: Deed(Healing, 15000, 1.0), xp: 3000, items: [("large_health_potion", 3)]),
+        ]),
+    ],
+)

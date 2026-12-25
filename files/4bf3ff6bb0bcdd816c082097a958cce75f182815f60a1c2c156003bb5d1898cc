@@ -1,0 +1,657 @@
+# Localisation : français (langue par défaut, repli de toute clé absente ailleurs).
+# Les noms des objets et des monstres viennent des fichiers de données (assets/data).
+# Métadonnées
+id: fr
+language: Français
+# Clés
+menu.solo: Jouer en solo
+menu.multiplayer: Multijoueur
+menu.settings: Paramètres
+menu.quit: Quitter
+menu.host: Héberger une partie
+menu.join: Rejoindre une partie
+menu.back: Retour
+menu.no_worlds: Aucun monde sauvegardé
+menu.delete: Supprimer
+menu.port: Port UDP
+menu.new_world: Nouveau monde
+menu.world_name: Nom du monde
+menu.seed: Seed (vide = aléatoire)
+menu.create: Créer et jouer
+menu.pseudo: Pseudo
+menu.irreversible: Cette action est irréversible.
+menu.confirm_delete: Oui, supprimer
+menu.cancel: Annuler
+menu.address: "Adresse de l'hôte (ip ou ip:port)"
+menu.connect: Se connecter
+pause.resume: Reprendre
+pause.to_menu: Quitter vers le menu
+pause.quit: Quitter le jeu
+pause.title: Pause
+settings.change: Changer
+settings.keys: Touches du clavier
+settings.controls: Commandes
+settings.small: Petite
+settings.medium: Moyenne
+settings.large: Grande
+settings.hidden: Masquée
+action.up: Avancer
+action.down: Reculer
+action.left: Aller à gauche
+action.right: Aller à droite
+action.interact: Interagir
+action.inventory: Sac
+action.skills: Compétences
+action.map: Carte
+action.chat: Chat
+action.dash: Ruée (anneau de ruée)
+action.ability: Capacité de l'arme
+action.rotate: Tourner l'objet à poser
+action.quick_stack: Ranger dans les coffres proches
+action.swap_rows: Changer de barre (+ molette)
+action.section_move: Déplacement
+action.section_actions: Actions
+action.section_ui: Interface
+action.section_hotbar: Barre rapide
+ui.inventory: Inventaire
+ui.trash: Poubelle
+ui.hand_craft: Fabrication à la main
+ui.workbench: Établi
+ui.workbench_2: Établi de fer
+ui.workbench_3: Établi d'argent
+ui.workbench_4: Établi de cobalt
+ui.workbench_5: Établi d'orichalque
+ui.smelter: Fonderie
+ui.pot: Marmite
+ui.alembic: Alambic
+ui.enchant: Table d'enchantement
+ui.forge: Forge des capacités
+ui.anvil: Enclume
+ui.teleporter: Téléporteur
+menu.last_save: "Dernière sauvegarde : {when}"
+menu.difficulty: "Difficulté : {value}"
+menu.death: "Mort : {value}"
+menu.pvp: "PvP (joueurs contre joueurs) : {value}"
+menu.peaceful: "Pacifique (monstres inoffensifs) : {value}"
+menu.delete_question: Supprimer définitivement le monde « {name} » et ses personnages ?
+settings.effects: "Effets : {n}/10"
+settings.minimap: "Mini-carte : {value}"
+settings.ui_scale: "Taille de l'interface : {n} %"
+settings.shake: "Tremblement de l'écran : {n}/10"
+settings.zoom: "Zoom : ×{n}"
+hud.hunger: Faim {n} / {max}
+hud.mana: Mana {n} / {max}
+settings.language: Langue
+settings.music: "Musique : {n}/10"
+settings.fullscreen: "Plein écran : {value}"
+settings.yes: oui
+settings.no: non
+hud.health: Vie {n} / {max}
+category.0: Tout
+category.1: Outils
+category.2: Armes
+category.3: Armures
+category.4: Accessoires
+category.5: Construction
+category.6: Nourriture
+category.7: Consommables
+category.8: Matériaux
+biome.0: Galeries Oubliées
+biome.1: Forêt Fongique
+biome.2: Lacs de Cristal
+biome.3: Forge Engloutie
+biome.4: Nécropole des Gardiens
+biome.5: Le Cœur
+biome.sub.0: Bois roux
+biome.sub.1: Jungle des Murmures
+biome.sub.2: Lagune cachée
+biome.sub.3: Dunes de cendre
+ability.hud: "{key} : {name}"
+ability.hud_cooldown: "{key} : {name} ({n} s)"
+ui.category: Catégorie
+skill.mining: Minage
+skill.melee: Corps à corps
+skill.ranged: Distance
+skill.magic: Magie
+skill.vitality: Vitalité
+skill.crafting: Artisanat
+skill.cooking: Cuisine
+skill.running: Course
+skill.gardening: Jardinage
+skill.fishing: Pêche
+skill.summoning: Invocation
+skill.explosives: Explosifs
+skill.healing: Soin
+need.monsters: des monstres
+need.crops: des cultures
+need.light: de la lumière (torches, lampes)
+need.beds: un lit
+need.ore: du minerai (filon ou veine)
+fishing.wait: Ça va mordre…
+fishing.hook: Ferre ! Maintiens le clic, relâche si la ligne se tend
+difficulty.easy: Facile
+difficulty.normal: Normal
+difficulty.hard: Difficile
+difficulty.nightmare: Cauchemar
+death.light: Légère (on garde tout)
+death.drop_bag: Le sac tombe au sol
+death.hardcore: Hardcore (perso perdu)
+pause.pvp: "PvP : {value}"
+pause.peaceful: "Pacifique : {value}"
+ago.now: à l'instant
+ago.minutes: il y a {n} min
+ago.hours: il y a {n} h
+ago.yesterday: hier
+ago.days: il y a {n} jours
+menu.bad_pseudo: "Pseudo : lettres, chiffres, espace, - et _ (32 max)"
+menu.delete_failed: "Suppression impossible : {error}"
+menu.bad_world_name: "Nom du monde : lettres, chiffres, - et _ (32 max)"
+menu.world_exists: Le monde « {name} » existe déjà
+menu.bad_port: "Port invalide : {port}"
+survival.respawn_point: Point de réapparition
+survival.fallen: Tu es tombé
+survival.respawn_in: Réapparition dans {n} s
+survival.respawning: Réapparition…
+survival.wait_fight: En attente de la fin du combat…
+map.me: "Moi : {x}, {y}"
+map.mouse: "Souris : {x}, {y}"
+map.recenter: Recentrer
+map.new_marker: Nouveau marqueur
+map.hint: "Clic droit : poser un marqueur"
+character.bad_name: "Nom : 2 à 16 caractères (lettres, chiffres, espace, - ou _)"
+character.name_taken: Ce nom est déjà pris
+creator.hair: Coupe
+creator.hair_color: Cheveux
+creator.beard: Barbe
+creator.skin: Peau
+creator.top: Haut
+creator.top_color: Couleur du haut
+creator.bottom: Bas
+creator.bottom_color: Couleur du bas
+creator.title: Votre personnage
+creator.name: Nom
+creator.hint: Glissez la souris sur le personnage pour le faire tourner
+creator.confirm: Valider
+action.slot: Case {n}
+key.ctrl: Ctrl
+key.ctrl_right: Ctrl droit
+key.shift: Maj
+key.shift_right: Maj droit
+key.space: Espace
+key.enter: Entrée
+key.escape: Échap
+key.backspace: Retour arrière
+key.up: Haut
+key.down: Bas
+key.left: Gauche
+key.right: Droite
+settings.press_key: Appuie sur une touche…
+settings.fixed_keys: Échap, les flèches et la souris ne changent pas.
+settings.defaults: Par défaut
+rarity.0: Commun
+rarity.1: Peu commun
+rarity.2: Rare
+rarity.3: Épique
+rarity.4: Légendaire
+placeable.furnace: Four
+placeable.drill: Foreuse
+placeable.advanced_drill: Foreuse améliorée
+placeable.arm: Bras robotique (filtre)
+placeable.fast_arm: Bras robotique rapide (filtre)
+placeable.conveyor: Tapis roulant
+placeable.auto_bench: Établi automatique
+placeable.connected_chest: Coffre connecté
+placeable.terminal: Terminal local
+placeable.global_terminal: Terminal global
+placeable.dev_chest: Coffre de dev
+placeable.mirror: Miroir
+placeable.autumn_tree: Arbre roux
+placeable.jungle_tree: Arbre de jungle
+placeable.tombstone: Pierre tombale
+placeable.cactus: Cactus
+placeable.wall_torch: Torche murale
+placeable.bush: Buisson
+placeable.light_shaft: Puits de lumière
+placeable.copper_lode: Filon de cuivre
+placeable.tin_lode: Filon d'étain
+placeable.iron_lode: Filon de fer
+placeable.silver_lode: Filon d'argent
+placeable.cobalt_lode: Filon de cobalt
+placeable.orichalcum_lode: Filon d'orichalque
+placeable.gold_lode: Filon d'or
+placeable.pet_bed: Lit de réanimation
+placeable.incubator: Couveuse
+placeable.nest: Nid
+placeable.sprinkler: Arroseur
+placeable.chest: Coffre
+bonus.armor: armure
+bonus.health: PV max
+bonus.regen: PV/s
+bonus.light: lumière (tuiles)
+bonus.mana: mana max
+bonus.mana_regen: mana/s
+bonus.dash: tuiles de ruée (Espace, toutes les 4 s)
+bonus.damage: dégâts
+bonus.melee: dégâts au corps à corps
+bonus.ranged: dégâts à distance
+bonus.magic: dégâts magiques
+bonus.heal: puissance de soin
+bonus.crit: chance de coup critique (×2)
+bonus.speed: vitesse
+bonus.mining: minage
+bonus.ore: chance de bloc miné double
+bonus.meal_time: durée des plats
+bonus.craft: chance de fabrication double
+bonus.harvest: chance de récolte double
+bonus.fishing: vitesse de pêche
+bonus.summon: dégâts des invocations
+bonus.blast: dégâts des explosifs
+pet.attack: attaque (se bat à tes côtés)
+pet.farming: agriculture (progresse quand tu cultives ou pêches)
+pet.exploration: exploration (progresse quand tu voyages)
+pet.support: soutien (progresse quand tu encaisses ou soignes)
+pet.mining: minage (progresse quand tu mines)
+tip.meal: "Plat : bonus et « Rassasié » (la faim baisse deux fois moins vite) pendant {n} min"
+tip.ingredient: "Ingrédient : cuisiné à la marmite, donne ce bonus"
+tip.pet: Familier — {role}
+tip.pet_damage: "{n} dégâts par coup"
+tip.pet_trait: "Trait (niv. {level}) : {bonus}"
+tip.bag_slots: +{n} cases d'inventaire
+tip.melee: Dégâts corps à corps
+tip.ranged: Dégâts de distance
+tip.magic: Dégâts magiques
+tip.bomb: Dégâts explosifs
+tip.summon: Dégâts des invocations
+tip.heal: Soin en zone (blesse un peu les ennemis)
+tip.spells_per_s: "{n} sorts/s"
+tip.hits_per_s: "{n} coups/s"
+tip.weapon: "{kind} : {damage}, {rate}"
+tip.mana_cost: Coûte {n} mana
+tip.mining_power: Dégâts miniers {n}
+tip.mining_faster: Minage {n} % plus rapide
+tip.armor: Armure {n}
+tip.food: Rassasie de {n}
+tip.potion_health: +{n} PV/s pendant {time} s (clic droit pour boire)
+tip.potion_mana: +{n} mana/s pendant {time} s (clic droit pour boire)
+tip.potion_stack: "Ne se cumule pas : relance l'effet en cours"
+tip.place: Se pose avec un clic droit
+meal.double: "Plat : double {a}"
+meal.pair: "Plat : {a} et {b}"
+armor.name: "{piece} de {class} {tier}"
+tip.family: "Famille : {name} (2 pièces ×{b2}, 3 ×{b3}, 4 ×{b4})"
+category.one.1: Outil
+category.one.2: Arme
+category.one.3: Armure
+category.one.4: Accessoire
+category.one.5: Construction
+category.one.6: Nourriture
+category.one.7: Consommable
+category.one.8: Matériau
+hud.gear: Équipement
+hud.talents: Talents
+hud.meal: Plat
+hud.starving: "Affamé : pas de régénération"
+hud.base: Base
+hud.satiety: Satiété ({n} %)
+hud.heal_potion: Potion de soin ({n} s)
+hud.life: Vie
+hud.god: "Mode dieu : elle ne baisse pas"
+hud.over_time: Avec le temps
+hud.hunger_title: Faim
+hud.mana_potion: Potion de mana ({n} s)
+hud.mana_title: Mana
+ui.pair: "{label} : {value}"
+hud.hunger_hint: Marcher et frapper la creusent aussi
+effect.regen: "Régénération : +{n} PV/s"
+effect.mana: "Mana : +{n} mana/s"
+effect.meal: "Rassasié : bonus du plat, la faim baisse deux fois moins vite"
+effect.left: "{n} s restantes"
+ui.recipe: "Recette : {name} (changer)"
+ui.recipe_none: "Recette : aucune (choisir)"
+ui.rename: Renommer
+ui.sort: Trier (regroupe les piles, les plus grosses d'abord)
+ui.terminal_hint: "Clic : prendre une pile. Shift + clic dans le sac : déposer."
+ui.coins: Tu as {coins} oboles des profondeurs.
+ui.offer: "{name} ×{count} — {price} pièces"
+ui.teleport_to: Vers ({x}, {y})
+ui.teleport_none: Pose un autre téléporteur pour voyager.
+ui.upgrade: "{name} +{from} -> +{to}  ({count} {material}, tu en as {have})"
+ui.anvil_hint: "Rien à améliorer : armes, outils et équipement s'améliorent ici."
+ui.forge_hint: Glisse ici une arme pour changer sa capacité (Maj).
+ui.ability: "Capacité : {name} — {text}"
+ui.cost: "{n} {name} (tu en as {have})"
+ui.reforge: "Changer au hasard : {price}"
+ui.nest_hint: Deux familiers vivants du même rôle pondent ici un œuf toutes les 5 minutes (troisième case).
+ui.incubation: "Incubation : {n} % — plus vite près {need} (8 tuiles)"
+ui.hatched: "Éclos : reprends ton familier !"
+ui.incubator_hint: "Pose un œuf de familier : il éclot en 10 minutes, 5 si son besoin est là."
+ui.pet_bed_hint: "Dépose ici un familier mort : il se réveille au bout de 10 minutes."
+ui.pet_awake: "Ton familier est réveillé : reprends-le !"
+ui.pet_bed_taking: Le lit le prend en charge…
+ui.revival: "Réanimation : encore {min} min {s} s"
+ui.enchant_hint: Glisse ici une arme, un outil ou une pièce d'équipement.
+ui.enchant_max: "Rareté maximale : plus rien à gagner."
+ui.enchant_cost: "Rareté : {from} -> {to}  ({count} {gem}, tu en as {have})"
+ui.sort_bag: Trier le sac (regroupe les piles, les plus grosses d'abord)
+ui.quick_stack: Ranger dans les coffres proches ({key})
+talent.max_rank: Rang maximal
+talent.tier: "Palier {tier} : {n} points dans cet arbre"
+talent.requires: "Demande : {name}"
+talent.no_point: Pas de point libre (un tous les {n} niveaux)
+ui.skill_level: "{name}  niv. {level}"
+ui.skill_header: "{name}  ·  niv. {level}"
+ui.points: "Points : {n}"
+ui.respec_tip: Rend tous les points de talent de toutes les compétences.\nConsomme 1 orbe d'oubli.
+ui.respec: Oublier (orbe d'oubli)
+talent.rank: Rang {rank}/{max}
+talent.current: "Actuel : {bonus}"
+talent.next: "Rang suivant : {bonus}"
+talent.learn: "Clic : apprendre un rang"
+ui.search_tip: Rechercher un objet par son nom
+ui.chest_name_tip: "Nom du coffre : Entrée pour valider, Échap pour annuler"
+act.summon: Invoquer le gardien
+act.share_map: Partager la carte
+act.sleep: Dormir
+act.toggle: "Actionner : {name}"
+act.door: "Ouvrir ou fermer : {name}"
+act.trade: "Commercer : {name}"
+act.teleport: Se téléporter
+act.upgrade: Améliorer un objet
+act.use: "Utiliser : {name}"
+act.open: "Ouvrir : {name}"
+act.open_named: Ouvrir « {name} »
+stat.health: PV max
+stat.armor: Armure
+stat.armor_value: "{n} (-{cut} % de dégâts)"
+stat.mining: Vitesse de minage
+stat.speed: Déplacement
+stat.regen: Régénération
+stat.regen_value: +{n} PV/s
+stat.summon: Invocations
+stat.crit: Coup critique
+stat.light: Lumière
+stat.light_value: +{n} tuiles
+stat.ore: Bloc miné double
+stat.craft: Fabrication double
+stat.harvest: Récolte double
+stat.fishing: Vitesse de pêche
+stat.meal_time: Durée des plats
+ui.stats: Statistiques
+ui.materials: "Matériaux :"
+slot.head: Tête
+slot.chest: Torse
+slot.legs: Jambes
+slot.feet: Pieds
+slot.neck: Collier
+slot.ring: Anneau
+slot.offhand: Main secondaire
+slot.bag: Sac
+slot.pet: Familier
+slot.pet_gear: Accessoire du familier
+cmd.god: "god : vie infinie, la faim ne baisse plus (bascule)"
+cmd.noclip: "noclip : traverser murs et liquides (bascule)"
+cmd.speed: "speed <x> : vitesse × x (3 par défaut, 1 pour revenir)"
+cmd.heal: "heal : vie, faim et mana au maximum"
+cmd.give: "give <objet> [n] : se donner un objet"
+cmd.tp: "tp <x> <y> | tp boss <boss> | tp player <from> <to> : se téléporter (tuiles)"
+cmd.spawn: "spawn <ennemi|boss> [n] : faire apparaître"
+cmd.killall: "killall : tuer les ennemis à 20 tuiles"
+cmd.reveal: "reveal : dévoiler toute la carte (ou remettre le brouillard)"
+cmd.skill: "skill <compétence> <niveau> : régler une compétence"
+cmd.help: "help : cette liste"
+cmd.host_only: Commandes réservées à l'hôte.
+cmd.revealed: Carte dévoilée (reveal à nouveau pour remettre le brouillard).
+cmd.fog: Brouillard rétabli.
+cmd.toggle: "{name} : {state}"
+cmd.on: activé
+cmd.off: désactivé
+cmd.speed_set: vitesse × {x}
+cmd.speed_usage: "usage : speed <x> (de 0,1 à 20)"
+cmd.healed: Vie, faim et mana au maximum.
+cmd.unknown_item: "Objet inconnu : {id} (Tab pour compléter)"
+cmd.give_usage: "usage : give <objet> [n]"
+cmd.at_arena: "Devant l'arène : {name}"
+cmd.unknown_boss: "Boss inconnu : {name}"
+cmd.teleported: Téléporté en {x} {y}
+cmd.tp_usage: "usage : tp <x> <y> | tp boss <boss>"
+cmd.boss_here: "{name} est déjà là."
+cmd.boss_spawned: "{name} apparaît dans son arène (tp boss {name})."
+cmd.unknown: "Inconnu : {name} (Tab pour compléter)"
+cmd.spawn_usage: "usage : spawn <ennemi|boss> [n] (1 à 50)"
+cmd.killed: "{n} ennemi(s) tué(s)."
+cmd.skill_set: "{name} : niveau {level}"
+cmd.unknown_skill: "Compétence inconnue : {name}"
+cmd.skill_usage: "usage : skill <compétence> <0 à {max}>"
+cmd.unknown_command: "Commande inconnue : {text} (help)"
+marker.home: Maison
+marker.ore: Minerai
+marker.danger: Danger
+marker.boss: Boss
+marker.star: Étoile
+marker.flag: Drapeau
+marker.portal: Portail
+marker.name_tip: Nom du marqueur ({n} caractères au plus)
+marker.shared: Partagé (visible par tous)
+marker.private: Privé (toi seul)
+marker.pinned: Épinglé
+marker.unpinned: Non épinglé
+marker.author: Posé par {name}
+marker.title: Marqueur ({x}, {y})
+marker.shared_by: Partagé, posé par {name}
+grip.upright: Lames, outils, frondes
+grip.bow: Arcs
+grip.gun: Armes à poudre
+grip.staff: Bâtons et sceptres
+grip.shield: Boucliers (main secondaire)
+grip.other: Autres objets
+boss.worm: Le Ver des Galeries
+boss.mother_spore: La Mère-Spore
+boss.hydra: L'Hydre de Cristal
+boss.colossus: Le Colosse de la Forge
+boss.spectral_king: Le Roi Spectral
+boss.heart: Le Cœur Éveillé
+boss.victory: "Le Cœur est vaincu ! Les profondeurs sont libérées… et le mode difficile commence : monstres plus forts, meilleurs butins, boss à réinvoquer."
+dungeon.0: Couvoir des larves
+dungeon.1: Moisissure rampante
+dungeon.2: Cité engloutie
+dungeon.3: Carrière ardente
+dungeon.4: Catacombes
+settings.tab_gameplay: Gameplay
+settings.tab_graphics: Graphisme
+settings.tab_audio: Audio
+settings.tab_interface: Interface
+menu.version: "Version : {v}"
+menu.close: Fermer
+difficulty.custom: Personnalisé
+menu.world_settings: Paramètres du monde
+menu.xp: "Multiplicateur d'XP : ×{n}"
+menu.resources: "Multiplicateur de ressources : ×{n}"
+# Objectifs et quêtes (src/quests.rs)
+action.journal: Journal
+ui.prospecting: Établi de prospection
+scan.arena: "Arène : {boss}"
+quest.journal: Journal
+quest.tab_main: Objectifs
+quest.tab_trades: Métiers
+quest.pin: Épingler
+quest.unpin: Désépingler
+quest.skip_tutorial: Passer le tutoriel
+quest.all_done: Tous les gardiens sont tombés.
+quest.reward: "Récompense : {reward}"
+quest.trade_done: Toutes les quêtes de ce métier sont faites.
+quest.completed: Objectif terminé
+quest.pin_step: "{quest} : {step}"
+quest.step.obtain: "Fabriquer : {item}"
+quest.step.place: "Poser : {item}"
+quest.step.find_arena: Trouver l'arène
+quest.step.defeat: "Vaincre : {boss}"
+quest.mine_dirt: Miner de la terre
+quest.gather_stone: Récolter de la pierre
+quest.craft_workbench: Fabriquer un établi
+quest.place_workbench: Poser votre établi
+quest.craft_torches: Fabriquer des torches
+quest.place_torch: Poser une torche
+quest.craft_furnace: Fabriquer un four
+quest.place_furnace: Poser votre four
+quest.smelt_copper: Fondre du cuivre
+quest.bake_bricks: Cuire des briques
+quest.find_tin: Trouver de l'étain
+quest.craft_smelter: Fabriquer une fonderie
+quest.place_smelter: Poser votre fonderie
+quest.make_bronze: Fabriquer du bronze
+quest.craft_pickaxe: Fabriquer une pioche en cuivre
+quest.craft_sword: Fabriquer une épée en cuivre
+quest.gather_jelly: Récolter de la gelée de larve
+quest.find_shards: Trouver des éclats de gardien
+quest.craft_prospecting_bench: Fabriquer un établi de prospection
+quest.place_prospecting_bench: Poser votre établi de prospection
+quest.craft_arena_scanner: Fabriquer un scanner d'arène
+quest.boss_worm: Le Ver des Galeries
+quest.boss_worm.lore: Un ver corrompu ronge les galeries. Les anciens gardiens n'en sont jamais revenus.
+quest.boss_mother_spore: La Mère-Spore
+quest.boss_mother_spore.lore: Au cœur de la forêt fongique, une reine immobile étouffe tout sous ses spores.
+quest.boss_hydra: L'Hydre de Cristal
+quest.boss_hydra.lore: Sous les lacs gelés, une hydre aux mille reflets garde le passage vers les profondeurs.
+quest.boss_colossus: Le Colosse de la Forge
+quest.boss_colossus.lore: La forge engloutie tremble encore sous les pas d'un colosse de métal en fusion.
+quest.boss_spectral_king: Le Roi Spectral
+quest.boss_spectral_king.lore: Dans la nécropole, un roi déchu commande aux spectres de ses anciens gardiens.
+quest.boss_heart: Le Cœur Éveillé
+quest.boss_heart.lore: Tout au fond bat le Cœur, la source de la corruption. Il attend ceux qui ont vaincu ses cinq gardiens.
+quest.mining_1: Miner du cuivre
+quest.mining_2: Miner de l'étain
+quest.mining_3: Miner du fer
+quest.mining_4: Miner de l'argent
+quest.mining_5: Miner du cobalt
+quest.melee_1: Infliger des dégâts au corps à corps
+quest.melee_2: Infliger beaucoup de dégâts au corps à corps
+quest.melee_3: Devenir une lame redoutée
+quest.melee_4: Devenir un maître d'armes
+quest.melee_5: Devenir une légende du corps à corps
+quest.ranged_1: Infliger des dégâts à distance
+quest.ranged_2: Infliger beaucoup de dégâts à distance
+quest.ranged_3: Devenir un tireur redouté
+quest.ranged_4: Devenir un tireur d'élite
+quest.ranged_5: Devenir une légende du tir
+quest.magic_1: Infliger des dégâts magiques
+quest.magic_2: Infliger beaucoup de dégâts magiques
+quest.magic_3: Devenir un mage redouté
+quest.magic_4: Devenir un archimage
+quest.magic_5: Devenir une légende de la magie
+quest.vitality_1: Encaisser des coups
+quest.vitality_2: Encaisser beaucoup de coups
+quest.vitality_3: Tenir bon sous les coups
+quest.vitality_4: Devenir un roc
+quest.vitality_5: Devenir indestructible
+quest.crafting_1: Fabriquer des objets
+quest.crafting_2: Fabriquer beaucoup d'objets
+quest.crafting_3: Devenir un artisan
+quest.crafting_4: Devenir un maître artisan
+quest.crafting_5: Devenir une légende de l'artisanat
+quest.cooking_1: Cuisiner des plats
+quest.cooking_2: Cuisiner beaucoup de plats
+quest.cooking_3: Devenir un cuisinier
+quest.cooking_4: Devenir un chef
+quest.cooking_5: Devenir une légende de la cuisine
+quest.running_1: Parcourir des tuiles
+quest.running_2: Parcourir beaucoup de tuiles
+quest.running_3: Devenir un explorateur
+quest.running_4: Devenir un grand voyageur
+quest.running_5: Parcourir les profondeurs de long en large
+quest.gardening_1: Récolter des bulbes terreux
+quest.gardening_2: Récolter des champis lunaires
+quest.gardening_3: Récolter des baies de givre
+quest.gardening_4: Récolter des piments de braise
+quest.gardening_5: Récolter des fleurs spectrales
+quest.fishing_1: Pêcher des goujons des galeries
+quest.fishing_2: Pêcher des anguilles fongiques
+quest.fishing_3: Pêcher des truites de cristal
+quest.fishing_4: Pêcher des poissons-braise
+quest.fishing_5: Pêcher des raies spectrales
+quest.summoning_1: Faire combattre vos créatures
+quest.summoning_2: Faire beaucoup combattre vos créatures
+quest.summoning_3: Devenir un invocateur
+quest.summoning_4: Devenir un maître invocateur
+quest.summoning_5: Devenir une légende de l'invocation
+quest.explosives_1: Faire sauter des choses
+quest.explosives_2: Faire sauter beaucoup de choses
+quest.explosives_3: Devenir un artificier
+quest.explosives_4: Devenir un démolisseur
+quest.explosives_5: Devenir une légende des explosifs
+quest.healing_1: Soigner des blessures
+quest.healing_2: Soigner beaucoup de blessures
+quest.healing_3: Devenir un soigneur
+quest.healing_4: Devenir un grand guérisseur
+quest.healing_5: Devenir une légende du soin
+# Sauvegardes d'une version plus récente
+character.too_new: Ce personnage vient d'une version plus récente du jeu : mettez le jeu à jour ou choisissez un autre nom
+menu.world_too_new: "« {name} » vient d'une version plus récente du jeu : mettez le jeu à jour pour l'ouvrir"
+# Recettes découvertes
+menu.all_recipes: "Toutes les recettes visibles : {value}"
+pause.all_recipes: "Toutes les recettes : {value}"
+level.up: "Niveau {n} !"
+level.short: "Nv {n}"
+level.name: "{name} (Nv {n})"
+hud.level: "XP {n} / {max}"
+hud.level_max: "Niveau maximal"
+cmd.level: "level <niveau> : régler le niveau du personnage"
+cmd.level_set: "Niveau {level}"
+cmd.level_usage: "usage : level <1 à {max}>"
+item.golden: "{name} doré(e)"
+item.temper_core: Noyau trempé
+tip.reinforced: "Renforcé : +10 %"
+ui.reinforce: "Renforcer {name} (1 {material}, tu en as {have})"
+placeable.splitter: Répartiteur
+item.splitter: Répartiteur
+placeable.underground: Tapis souterrain
+item.underground_belt: Tapis souterrain
+placeable.recycler: Recycleur
+item.recycler: Recycleur
+item.flute: Flûte de roseau
+item.drum: Tambour
+item.zither: Cithare
+tip.instrument: "Touches 1 à 8 : jouer une note"
+placeable.fence: Clôture
+item.fence: Clôture
+placeable.fence_gate: Portillon
+item.fence_gate: Portillon
+item.milk: Lait
+item.boat: Barque
+item.abyss_perch: Perche des abysses
+item.shadow_carp: "Carpe d'ombre"
+item.glow_catfish: Silure lumineux
+item.abyss_shard: "Éclat d'abîme"
+item.abyss_amulet: Amulette des abysses
+pause.hard_mode: "Mode difficile : {value}"
+menu.world_unreadable: "Le monde « {name} » n'a pas pu être lu : rien n'a été écrasé (une copie .bak est gardée dans le dossier des mondes)."
+placeable.peddler: Brocanteur
+placeable.herbalist: Herboriste
+placeable.smith: Forgeronne
+cmd.clearinventory: "clearinventory [joueur] : vider son inventaire, ou celui d'un joueur"
+cmd.cleared: Inventaire vidé.
+cmd.cleared_player: "Inventaire de {name} vidé."
+cmd.unknown_player: "Aucun joueur nommé « {name} »."
+action.drop: Jeter l'objet tenu
+settings.tab_controls: Commandes
+settings.world_host_only: "Options du monde (PvP, pacifique, recettes, mode difficile) : en partie, chez l'hôte."
+settings.press_button: Appuie sur un bouton…
+settings.left_stick: Stick gauche
+pad.up: Croix haut
+pad.down: Croix bas
+pad.left: Croix gauche
+pad.right: Croix droite
+item.log: Bûche
+item.log_sapling: "Pousse d'arbre"
+item.wooden_pickaxe: Pioche en bois
+item.wooden_sword: Épée en bois
+item.wooden_bow: Arc en bois
+quest.craft_wooden_pickaxe: Fabriquer une pioche en bois
+placeable.fallen_log: Bois
+placeable.root_log: Souche-mère
+item.root_log: Souche-mère
+quest.gather_logs: Ramasser des bûches (frapper le bois qui pousse autour d'une souche-mère)
+mining.too_hard: "Trop dur ({have} / {need})"
+menu.test_world: Monde de test (dev)
+ui.recipe_model: "Pose l'objet à fabriquer dans la dernière case (le modèle n'est pas consommé)."
+settings.dev_light: "Lumière (dev) : {value}"
+settings.dev_light_auto: Auto

@@ -1,0 +1,20 @@
+// Silhouette d'un joueur caché par un mur : une couleur unie, translucide. Le test de profondeur (voir
+// avatar.rs) ne la laisse passer que là où quelque chose est devant le modèle ; la profondeur est avancée de
+// `params.x` pour que seul un obstacle nettement devant compte (pas un bras passé derrière le torse).
+import bevy_pbr::render::forward_io::VertexOutput;
+
+@group(constants::MATERIAL_BIND_GROUP) @binding(0) var<uniform> color: vec4<f32>;
+@group(constants::MATERIAL_BIND_GROUP) @binding(1) var<uniform> params: vec4<f32>;
+
+struct Output {
+    @location(0) color: vec4<f32>,
+    @builtin(frag_depth) depth: f32,
+}
+
+@fragment
+fn fragment(in: VertexOutput) -> Output {
+    var out: Output;
+    out.color = color;
+    out.depth = in.position.z + params.x;
+    return out;
+}

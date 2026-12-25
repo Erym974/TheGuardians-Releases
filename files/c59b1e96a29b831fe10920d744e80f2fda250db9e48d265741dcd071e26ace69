@@ -1,0 +1,10 @@
+// Mort en éclats, par nom de modèle (assets/models/<nom>.vox). Sans entrée : couleurs du modèle, et tous
+// les voxels de sa partie lumineuse (<nom>_glow.vox) deviennent des éclats lumineux.
+// glow_share : part des éclats tirés de la partie lumineuse (répétée s'il le faut).
+// glow_life : durée de vie de ces éclats lumineux, en secondes (ils s'éteignent avant les autres).
+{
+    // Pierre presque noire, un quart de braises qui s'éteignent vite.
+    "colossus": (glow_share: Some(0.25), glow_life: Some(0.8)),
+    // Os clairs, deux ou trois éclats rouges (les yeux).
+    "skeleton_guard": (glow_share: Some(0.04)),
+}

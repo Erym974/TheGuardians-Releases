@@ -1,0 +1,18 @@
+// Marchands, dans l'ordre : Brocanteur, Herboriste, Forgeronne (voir Placeable::merchant).
+// Un marchand s'installe dans une pièce fermée, éclairée, avec un lit libre, après `unlock` boss vaincus.
+// offers : (objet, nombre, prix en oboles des profondeurs). Rien qui ouvre un palier avant son boss : les bombes
+// (minage 4) et le téléporteur (palier 3) sont chez la Forgeronne.
+[
+    (name: "Brocanteur", unlock: 0, offers: [
+        ("torch", 5, 2), ("bulb_seed", 2, 3), ("fishing_rod", 1, 15), ("rail", 20, 10),
+        ("minecart", 1, 25), ("leather_bag", 1, 40), ("larva_pup", 1, 60),
+    ]),
+    (name: "Herboriste", unlock: 1, offers: [
+        ("log_sapling", 2, 4), ("carrot_seed", 2, 4), ("tomato_seed", 2, 6), ("moon_cap_seed", 2, 5), ("frost_berry_seed", 2, 8), ("ember_pepper_seed", 2, 12), ("ghost_bloom_seed", 2, 16),
+        ("meal_earth_bulb_moon_cap", 1, 20), ("spore_kitten", 1, 120), ("forget_orb", 1, 150),
+    ]),
+    (name: "Forgeronne", unlock: 2, offers: [
+        ("bronze_bar", 5, 20), ("iron_bar", 5, 20), ("gold_bar", 3, 30), ("anvil", 1, 30), ("powder_shot", 20, 10), ("bomb", 3, 8), ("teleporter", 1, 80),
+        ("ancient_key", 1, 120), ("crystal_sprite", 1, 250),
+    ]),
+]

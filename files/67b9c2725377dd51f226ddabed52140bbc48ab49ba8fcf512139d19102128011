@@ -1,0 +1,37 @@
+// Tenue des objets en main (éditeur de calibrage, menu principal).
+(
+    families: {
+        Staff: (
+            offset: (0.0, 0.0, -0.049999982),
+            rotation: (41.459152, 2.811264, 0.0),
+            scale: 1.0,
+        ),
+        Bow: (
+            offset: (0.050000027, 1.0500001, 0.049999997),
+            rotation: (5.7295837, -90.0, 90.0),
+            scale: 1.0,
+        ),
+        Upright: (
+            offset: (0.0, -0.049999997, 0.0),
+            rotation: (171.45917, -110.0, 100.0),
+            scale: 1.0,
+        ),
+    },
+    items: {
+        "fishing_rod": (
+            offset: (0.049999997, -0.049999997, -0.19999999),
+            rotation: (171.45917, -160.0, 100.0),
+            scale: 1.0,
+        ),
+        "fungite_sword": (
+            offset: (0.0, 0.24999999, 0.0),
+            rotation: (171.45917, -110.0, 90.0),
+            scale: 1.0,
+        ),
+        "watering_can": (
+            offset: (-0.099999994, -0.050000027, -0.29999998),
+            rotation: (-178.54083, -180.0, 100.0),
+            scale: 1.0,
+        ),
+    },
+)

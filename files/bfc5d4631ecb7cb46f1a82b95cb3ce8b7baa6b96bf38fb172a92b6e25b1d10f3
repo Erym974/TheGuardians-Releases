@@ -1,0 +1,1127 @@
+# Localisation : English
+# Metadata
+id: en
+language: English
+# Keys
+menu.solo: Play solo
+menu.multiplayer: Multiplayer
+menu.settings: Settings
+menu.quit: Quit
+menu.host: Host a game
+menu.join: Join a game
+menu.back: Back
+menu.no_worlds: No saved world
+menu.delete: Delete
+menu.port: UDP port
+menu.new_world: New world
+menu.world_name: World name
+menu.seed: Seed (empty = random)
+menu.create: Create and play
+menu.pseudo: Name
+menu.irreversible: This cannot be undone.
+menu.confirm_delete: Yes, delete
+menu.cancel: Cancel
+menu.address: "Host address (ip or ip:port)"
+menu.connect: Connect
+pause.resume: Resume
+pause.to_menu: Quit to menu
+pause.quit: Quit game
+pause.title: Pause
+settings.change: Change
+settings.keys: Keyboard
+settings.controls: Controls
+settings.small: Small
+settings.medium: Medium
+settings.large: Large
+settings.hidden: Hidden
+action.up: Move up
+action.down: Move down
+action.left: Move left
+action.right: Move right
+action.interact: Interact
+action.inventory: Bag
+action.skills: Skills
+action.map: Map
+action.chat: Chat
+action.dash: Dash (dash ring)
+action.ability: Weapon ability
+action.rotate: Rotate the object to place
+action.quick_stack: Store in nearby chests
+action.swap_rows: Switch bar (+ wheel)
+action.section_move: Movement
+action.section_actions: Actions
+action.section_ui: Interface
+action.section_hotbar: Hotbar
+ui.inventory: Inventory
+ui.trash: Trash
+ui.hand_craft: Hand crafting
+ui.workbench: Workbench
+ui.workbench_2: Iron workbench
+ui.workbench_3: Silver workbench
+ui.workbench_4: Cobalt workbench
+ui.workbench_5: Orichalcum workbench
+ui.smelter: Smelter
+ui.pot: Cooking pot
+ui.alembic: Alembic
+ui.enchant: Enchanting table
+ui.forge: Ability forge
+ui.anvil: Anvil
+ui.teleporter: Teleporter
+menu.last_save: "Last saved: {when}"
+menu.difficulty: "Difficulty: {value}"
+menu.death: "Death: {value}"
+menu.pvp: "PvP (player versus player): {value}"
+menu.peaceful: "Peaceful (harmless monsters): {value}"
+menu.delete_question: Permanently delete the world "{name}" and its characters?
+settings.effects: "Effects: {n}/10"
+settings.minimap: "Minimap: {value}"
+settings.ui_scale: "Interface size: {n} %"
+settings.shake: "Screen shake: {n}/10"
+settings.zoom: "Zoom: ×{n}"
+hud.hunger: Hunger {n} / {max}
+hud.mana: Mana {n} / {max}
+settings.language: Language
+settings.music: "Music: {n}/10"
+settings.fullscreen: "Fullscreen: {value}"
+settings.yes: yes
+settings.no: no
+hud.health: Health {n} / {max}
+category.0: All
+category.1: Tools
+category.2: Weapons
+category.3: Armor
+category.4: Accessories
+category.5: Building
+category.6: Food
+category.7: Consumables
+category.8: Materials
+biome.0: Forgotten Galleries
+biome.1: Fungal Forest
+biome.2: Crystal Lakes
+biome.3: Sunken Forge
+biome.4: Guardians' Necropolis
+biome.5: The Heart
+biome.sub.0: Russet Woods
+biome.sub.1: Whispering Jungle
+biome.sub.2: Hidden Lagoon
+biome.sub.3: Ash Dunes
+ability.hud: "{key}: {name}"
+ability.hud_cooldown: "{key}: {name} ({n} s)"
+ui.category: Category
+# Items and monsters (item.<id>, mob.<id>)
+item.dirt: Dirt
+item.stone: Stone
+item.copper_ore: Copper ore
+item.workbench: Crude workbench
+item.iron_workbench: Iron workbench
+item.silver_workbench: Silver workbench
+item.cobalt_workbench: Cobalt workbench
+item.orichalcum_workbench: Orichalcum workbench
+item.dev_chest: Dev chest
+item.chest: Chest
+item.torch: Torch
+item.copper_pickaxe: Copper pickaxe
+item.copper_sword: Copper sword
+item.sling: Sling
+item.shard_staff: Shard staff
+item.larva_jelly: Larva jelly
+item.guardian_shard: Guardian shard
+item.worm_bait: Worm bait
+item.worm_scale: Worm scale
+item.scale_pickaxe: Scale pickaxe
+item.scale_sword: Scale sword
+item.scale_bow: Scale bow
+item.mycelium: Mycelium
+item.fungite: Fungite ore
+item.spore_cap: Spore cap
+item.toxic_gland: Toxic gland
+item.spore_offering: Fungal offering
+item.spore_heart: Spore heart
+item.fungite_pickaxe: Fungite pickaxe
+item.fungite_sword: Fungite sword
+item.spore_staff: Spore staff
+item.copper_bar: Copper bar
+item.fungite_bar: Fungite bar
+item.circuit: Circuit
+item.furnace: Furnace
+item.generator: Generator
+item.cable: Cable
+item.drill: Drill
+item.conveyor: Conveyor belt
+item.arm: Robotic arm
+item.auto_bench: Automatic workbench
+item.crystal_shard: Crystal shard
+item.azurite: Azurite ore
+item.prism_eye: Prismatic eye
+item.azurite_bar: Azurite bar
+item.prism_lure: Prismatic lure
+item.hydra_crystal: Hydra crystal
+item.azurite_pickaxe: Azurite pickaxe
+item.azurite_sword: Azurite sword
+item.azurite_bow: Azurite bow
+item.azurite_staff: Azurite staff
+item.connected_chest: Connected chest
+item.terminal: Local terminal
+item.basalt: Basalt
+item.magmite: Magmite ore
+item.gear: Ancient gear
+item.ember: Live ember
+item.magmite_bar: Magmite bar
+item.forge_ember: Forge ember
+item.colossus_core: Colossus core
+item.magmite_pickaxe: Magmite pickaxe
+item.magmite_sword: Magmite sword
+item.magmite_bow: Magmite bow
+item.magmite_staff: Magmite staff
+item.ruin_stone: Ruin stone
+item.spectrite: Spectrite ore
+item.ectoplasm: Ectoplasm
+item.bone_dust: Bone dust
+item.spectrite_bar: Spectrite bar
+item.crypt_seal: Crypt seal
+item.king_crown: Spectral crown
+item.spectrite_sword: Spectrite sword
+item.spectrite_bow: Spectrite bow
+item.spectrite_staff: Spectrite staff
+item.global_terminal: Global terminal
+item.core_stone: Heart stone
+item.core_key: Heart key
+item.heart_relic: Heart relic
+item.root: Root
+item.brick: Brick
+item.packed_earth_wall: Packed earth wall
+item.cut_stone_wall: Cut stone wall
+item.brick_wall: Brick wall
+item.wood_wall: Wooden wall
+item.map_table: Map table
+item.shovel: Shovel
+item.iron_shovel: Iron shovel
+item.silver_shovel: Silver shovel
+item.cobalt_shovel: Cobalt shovel
+item.bridge: Wooden bridge
+item.wood_floor: Parquet floor
+item.stone_floor: Paving
+item.checker_floor: Checkered tiles
+item.bed: Bed
+item.table: Table
+item.chair: Chair
+item.rug: Rug
+item.shelf: Shelf
+item.anvil: Anvil
+item.enchant_table: Enchanting table
+item.wooden_shield: Wooden shield
+item.copper_shield: Copper shield
+item.azurite_shield: Azurite shield
+item.lantern: Lantern
+item.crystal_lantern: Crystal lantern
+item.leather_bag: Larva leather bag
+item.reinforced_bag: Reinforced satchel
+item.guardian_bag: Guardian's pack
+item.tin_ore: Tin ore
+item.iron_ore: Iron ore
+item.silver_ore: Silver ore
+item.cobalt_ore: Cobalt ore
+item.orichalcum_ore: Orichalcum ore
+item.gold_ore: Gold ore
+item.amber: Amber
+item.emerald: Emerald
+item.sapphire: Sapphire
+item.ruby: Ruby
+item.amethyst: Amethyst
+item.tin_bar: Tin bar
+item.iron_bar: Iron bar
+item.silver_bar: Silver bar
+item.cobalt_bar: Cobalt bar
+item.orichalcum_bar: Orichalcum bar
+item.gold_bar: Gold bar
+item.bronze_bar: Bronze
+item.fungal_steel_bar: Fungal steel
+item.blue_silver_bar: Blue silver
+item.ember_steel_bar: Ember steel
+item.spectral_alloy_bar: Spectral alloy
+item.smelter: Smelter
+item.gold_ring: Gold ring
+item.gold_necklace: Gold necklace
+item.amber_necklace: Amber necklace
+item.recall_stone: Recall stone
+item.dash_ring: Dash ring
+item.emerald_ring: Emerald ring
+item.sapphire_necklace: Sapphire necklace
+item.ruby_ring: Ruby ring
+item.amethyst_ring: Amethyst ring
+item.hoe: Hoe
+item.watering_can: Watering can
+item.iron_hoe: Iron hoe
+item.silver_hoe: Silver hoe
+item.cobalt_hoe: Cobalt hoe
+item.sprinkler: Sprinkler
+item.fishing_rod: Fishing rod
+item.cooking_pot: Cooking pot
+item.alembic: Alembic
+item.bulb_seed: Earth bulb seed
+item.moon_cap_seed: Moon cap spore
+item.frost_berry_seed: Frost berry pip
+item.ember_pepper_seed: Ember pepper seed
+item.carrot_seed: Carrot seed
+item.tomato_seed: Tomato seed
+item.ghost_bloom_seed: Ghost bloom bulbil
+item.carrot: Carrot
+item.tomato: Tomato
+item.berry_soup: Berry soup
+item.meat_stew: Meat stew
+item.omelette: Mushroom omelette
+item.carrot_soup: Carrot velouté
+item.pepper_skewer: Spicy skewer
+item.fish_stew: Bouillabaisse
+item.tomato_soup: Tomato soup
+item.spectral_broth: Spectral broth
+item.raw_meat: Raw meat
+item.chicken_egg: Chicken egg
+item.leather: Leather
+item.earth_bulb: Earth bulb
+item.moon_cap: Moon cap
+item.frost_berry: Frost berry
+item.ember_pepper: Ember pepper
+item.ghost_bloom: Ghost bloom
+item.gallery_gudgeon: Gallery gudgeon
+item.fungal_eel: Fungal eel
+item.crystal_trout: Crystal trout
+item.ember_fish: Emberfish
+item.spectral_ray: Spectral ray
+item.forget_orb: Orb of oblivion
+item.copper_hammer: Copper hammer
+item.magmite_hammer: Magmite maul
+item.copper_spear: Copper spear
+item.azurite_spear: Azurite pike
+item.bronze_blunderbuss: Bronze blunderbuss
+item.ember_musket: Ember musket
+item.powder_shot: Powder shot
+item.arrow: Arrow
+item.poison_arrow: Poison arrow
+item.fire_arrow: Fire arrow
+item.bomb: Bomb
+item.remote_bomb: Remote bomb
+item.detonator: Detonator
+item.big_bomb: Big bomb
+item.wisp_tome: Tome of wisps
+item.spectral_grimoire: Spectral grimoire
+item.root_tome: Tome of roots
+item.ember_tome: Tome of embers
+item.crystal_codex: Crystal codex
+item.ancient_key: Ancient key
+item.ancient_coin: Deep obol
+item.teleporter: Teleporter
+item.rail: Rail
+item.bucket: Bucket
+item.water_bucket: Water bucket
+item.minecart: Minecart
+item.larva_pup: Tamed larva
+item.spore_kitten: Spore kitten
+item.crystal_sprite: Crystal sprite
+item.door: Door
+item.switch: Switch
+item.pressure_plate: Pressure plate
+item.timer: Timer
+item.detector: Detector
+item.and_gate: AND gate
+item.or_gate: OR gate
+item.not_gate: NOT gate
+item.electric_lamp: Electric lamp
+item.turret: Turret
+item.spike_trap: Spike trap
+item.painting: Painting
+item.flower_pot: Flower pot
+item.bookshelf: Bookshelf
+item.autumn_tree: Russet tree
+item.jungle_tree: Jungle tree
+item.tombstone: Tombstone
+item.copper_scanner: Copper scanner
+item.tin_scanner: Tin scanner
+item.iron_scanner: Iron scanner
+item.silver_scanner: Silver scanner
+item.cobalt_scanner: Cobalt scanner
+item.orichalcum_scanner: Orichalcum scanner
+item.gold_scanner: Gold scanner
+item.ability_forge: Ability forge
+item.bush: Bush
+item.cactus: Cactus
+item.mirror: Mirror
+item.copper_scepter: Copper scepter
+item.scale_scepter: Scale scepter
+item.fungite_scepter: Fungite scepter
+item.azurite_scepter: Azurite scepter
+item.magmite_scepter: Magmite scepter
+item.spectrite_scepter: Spectrite scepter
+item.small_health_potion: Small health potion
+item.medium_health_potion: Health potion
+item.large_health_potion: Large health potion
+item.small_mana_potion: Small mana potion
+item.medium_mana_potion: Mana potion
+item.large_mana_potion: Large mana potion
+item.apprentice_ring: Apprentice's ring
+item.sage_necklace: Sage's necklace
+item.arcane_ring: Arcane ring
+item.soul_amulet: Soul amulet
+mob.larva_queen: Larva Queen
+mob.old_redcap: Old Redcap
+mob.prism_crab: Prism Crab
+mob.sentinel_automaton: Sentinel Automaton
+skill.mining: Mining
+skill.melee: Melee
+skill.ranged: Ranged
+skill.magic: Magic
+skill.vitality: Vitality
+skill.crafting: Crafting
+skill.cooking: Cooking
+skill.running: Running
+skill.gardening: Gardening
+skill.fishing: Fishing
+skill.summoning: Summoning
+skill.explosives: Explosives
+skill.healing: Healing
+need.monsters: monsters
+need.crops: crops
+need.light: light (torches, lamps)
+need.beds: a bed
+need.ore: ore (lode or vein)
+fishing.wait: Something's about to bite…
+fishing.hook: Strike! Hold the click, let go if the line gets tight
+difficulty.easy: Easy
+difficulty.normal: Normal
+difficulty.hard: Hard
+difficulty.nightmare: Nightmare
+death.light: Light (keep everything)
+death.drop_bag: The bag drops to the ground
+death.hardcore: Hardcore (character lost)
+pause.pvp: "PvP: {value}"
+pause.peaceful: "Peaceful: {value}"
+ago.now: just now
+ago.minutes: "{n} min ago"
+ago.hours: "{n} h ago"
+ago.yesterday: yesterday
+ago.days: "{n} days ago"
+menu.bad_pseudo: "Name: letters, digits, space, - and _ (32 max)"
+menu.delete_failed: "Could not delete: {error}"
+menu.bad_world_name: "World name: letters, digits, - and _ (32 max)"
+menu.world_exists: The world "{name}" already exists
+menu.bad_port: "Invalid port: {port}"
+survival.respawn_point: Respawn point
+survival.fallen: You have fallen
+survival.respawn_in: Respawning in {n} s
+survival.respawning: Respawning…
+survival.wait_fight: Waiting for the fight to end…
+map.me: "Me: {x}, {y}"
+map.mouse: "Mouse: {x}, {y}"
+map.recenter: Recenter
+map.new_marker: New marker
+map.hint: "Right click: place a marker"
+character.bad_name: "Name: 2 to 16 characters (letters, digits, space, - or _)"
+character.name_taken: This name is already taken
+creator.hair: Haircut
+creator.hair_color: Hair
+creator.beard: Beard
+creator.skin: Skin
+creator.top: Top
+creator.top_color: Top colour
+creator.bottom: Bottom
+creator.bottom_color: Bottom colour
+creator.title: Your character
+creator.name: Name
+creator.hint: Drag the mouse over the character to turn it
+creator.confirm: Confirm
+action.slot: Slot {n}
+key.ctrl: Ctrl
+key.ctrl_right: Right Ctrl
+key.shift: Shift
+key.shift_right: Right Shift
+key.space: Space
+key.enter: Enter
+key.escape: Esc
+key.backspace: Backspace
+key.up: Up
+key.down: Down
+key.left: Left
+key.right: Right
+settings.press_key: Press a key…
+settings.fixed_keys: Esc, the arrows and the mouse cannot be changed.
+settings.defaults: Defaults
+rarity.0: Common
+rarity.1: Uncommon
+rarity.2: Rare
+rarity.3: Epic
+rarity.4: Legendary
+placeable.furnace: Furnace
+placeable.drill: Drill
+placeable.advanced_drill: Advanced drill
+placeable.arm: Robotic arm (filter)
+placeable.fast_arm: Fast robotic arm (filter)
+placeable.conveyor: Conveyor belt
+placeable.auto_bench: Automatic workbench
+placeable.connected_chest: Connected chest
+placeable.terminal: Local terminal
+placeable.global_terminal: Global terminal
+placeable.dev_chest: Dev chest
+placeable.mirror: Mirror
+placeable.autumn_tree: Russet tree
+placeable.jungle_tree: Jungle tree
+placeable.tombstone: Tombstone
+placeable.cactus: Cactus
+placeable.wall_torch: Wall torch
+placeable.bush: Bush
+placeable.light_shaft: Light shaft
+placeable.copper_lode: Copper lode
+placeable.tin_lode: Tin lode
+placeable.iron_lode: Iron lode
+placeable.silver_lode: Silver lode
+placeable.cobalt_lode: Cobalt lode
+placeable.orichalcum_lode: Orichalcum lode
+placeable.gold_lode: Gold lode
+placeable.pet_bed: Revival bed
+placeable.incubator: Incubator
+placeable.nest: Nest
+placeable.sprinkler: Sprinkler
+placeable.chest: Chest
+bonus.armor: armor
+bonus.health: max HP
+bonus.regen: HP/s
+bonus.light: light (tiles)
+bonus.mana: max mana
+bonus.mana_regen: mana/s
+bonus.dash: dash tiles (Space, every 4 s)
+bonus.damage: damage
+bonus.melee: melee damage
+bonus.ranged: ranged damage
+bonus.magic: magic damage
+bonus.heal: healing power
+bonus.crit: critical hit chance (×2)
+bonus.speed: speed
+bonus.mining: mining
+bonus.ore: double mined block chance
+bonus.meal_time: meal duration
+bonus.craft: double craft chance
+bonus.harvest: double harvest chance
+bonus.fishing: fishing speed
+bonus.summon: summon damage
+bonus.blast: explosive damage
+pet.attack: attack (fights by your side)
+pet.farming: farming (grows when you farm or fish)
+pet.exploration: exploration (grows when you travel)
+pet.support: support (grows when you take hits or heal)
+pet.mining: mining (grows when you mine)
+tip.meal: "Meal: bonus and "Well fed" (hunger drops half as fast) for {n} min"
+tip.ingredient: "Ingredient: cooked in the pot, gives this bonus"
+tip.pet: Pet — {role}
+tip.pet_damage: "{n} damage per hit"
+tip.pet_trait: "Trait (lvl {level}): {bonus}"
+tip.bag_slots: +{n} inventory slots
+tip.melee: Melee damage
+tip.ranged: Ranged damage
+tip.magic: Magic damage
+tip.bomb: Explosive damage
+tip.summon: Summon damage
+tip.heal: Area heal (slightly hurts enemies)
+tip.spells_per_s: "{n} casts/s"
+tip.hits_per_s: "{n} hits/s"
+tip.weapon: "{kind}: {damage}, {rate}"
+tip.mana_cost: Costs {n} mana
+tip.mining_power: Mining damage {n}
+tip.mining_faster: Mining {n} % faster
+tip.armor: Armor {n}
+tip.food: Restores {n} hunger
+tip.potion_health: +{n} HP/s for {time} s (right click to drink)
+tip.potion_mana: +{n} mana/s for {time} s (right click to drink)
+tip.potion_stack: "Does not stack: restarts the current effect"
+tip.place: Place it with a right click
+meal.double: "Meal: double {a}"
+meal.pair: "Meal: {a} and {b}"
+armor.name: "{tier} {class} {piece}"
+tip.family: "Set: {name} (2 pieces ×{b2}, 3 ×{b3}, 4 ×{b4})"
+category.one.1: Tool
+category.one.2: Weapon
+category.one.3: Armor
+category.one.4: Accessory
+category.one.5: Building
+category.one.6: Food
+category.one.7: Consumable
+category.one.8: Material
+# Class armor (armor.<class>, armor.<class>.<piece 0-3>, armor.<material>) and sets (family.<Class>.<tier>)
+armor.warrior: Warrior
+armor.warrior.0: Helm
+armor.warrior.1: Cuirass
+armor.warrior.2: Greaves
+armor.warrior.3: Sabatons
+armor.mage: Mage
+armor.mage.0: Hat
+armor.mage.1: Robe
+armor.mage.2: Hose
+armor.mage.3: Shoes
+armor.archer: Archer
+armor.archer.0: Hood
+armor.archer.1: Jacket
+armor.archer.2: Breeches
+armor.archer.3: Boots
+armor.healer: Healer
+armor.healer.0: Crown
+armor.healer.1: Tunic
+armor.healer.2: Leggings
+armor.healer.3: Sandals
+armor.copper: Copper
+armor.scale: Scale
+armor.fungite: Fungite
+armor.azurite: Azurite
+armor.magmite: Magmite
+armor.spectrite: Spectrite
+family.Warrior.0: Copper Rampart
+family.Warrior.1: Wyrm Scales
+family.Warrior.2: Spore Carapace
+family.Warrior.3: Frost Aegis
+family.Warrior.4: Ember Bastion
+family.Warrior.5: Spectral Guard
+family.Mage.0: Apprentice's Garb
+family.Mage.1: Scaled Mantle
+family.Mage.2: Fungal Veils
+family.Mage.3: Crystal Arcana
+family.Mage.4: Blaze Garb
+family.Mage.5: Void Arcana
+family.Archer.0: Gallery Tracker
+family.Archer.1: Scale Hunter
+family.Archer.2: Spore Prowler
+family.Archer.3: Crystal Eye
+family.Archer.4: Ember Shot
+family.Archer.5: Ghost Arrow
+family.Healer.0: Budding Sap
+family.Healer.1: Soothing Molt
+family.Healer.2: Breath of Moss
+family.Healer.3: Clear Spring
+family.Healer.4: Fertile Ash
+family.Healer.5: Glow of Souls
+hud.gear: Equipment
+hud.talents: Talents
+hud.meal: Meal
+hud.starving: "Starving: no regeneration"
+hud.base: Base
+hud.satiety: Fullness ({n} %)
+hud.heal_potion: Healing potion ({n} s)
+hud.life: Health
+hud.god: "God mode: it does not drop"
+hud.over_time: Over time
+hud.hunger_title: Hunger
+hud.mana_potion: Mana potion ({n} s)
+hud.mana_title: Mana
+ui.pair: "{label}: {value}"
+hud.hunger_hint: Walking and hitting also make you hungry
+effect.regen: "Regeneration: +{n} HP/s"
+effect.mana: "Mana: +{n} mana/s"
+effect.meal: "Well fed: meal bonus, hunger drops half as fast"
+effect.left: "{n} s left"
+ui.recipe: "Recipe: {name} (change)"
+ui.recipe_none: "Recipe: none (choose)"
+ui.rename: Rename
+ui.sort: Sort (merges stacks, biggest first)
+ui.terminal_hint: "Click: take a stack. Shift + click in the bag: store."
+ui.coins: You have {coins} deep obols.
+ui.offer: "{name} ×{count} — {price} coins"
+ui.teleport_to: To ({x}, {y})
+ui.teleport_none: Place another teleporter to travel.
+ui.upgrade: "{name} +{from} -> +{to}  ({count} {material}, you have {have})"
+ui.anvil_hint: "Nothing to upgrade: weapons, tools and gear are upgraded here."
+ui.forge_hint: Drop a weapon here to change its ability (Shift).
+ui.ability: "Ability: {name} — {text}"
+ui.cost: "{n} {name} (you have {have})"
+ui.reforge: "Random change: {price}"
+ui.nest_hint: Two living pets of the same role lay an egg here every 5 minutes (third slot).
+ui.incubation: "Incubation: {n} % — faster near {need} (8 tiles)"
+ui.hatched: "Hatched: take your pet back!"
+ui.incubator_hint: "Place a pet egg: it hatches in 10 minutes, 5 if its need is nearby."
+ui.pet_bed_hint: "Drop a dead pet here: it wakes up after 10 minutes."
+ui.pet_awake: "Your pet is awake: take it back!"
+ui.pet_bed_taking: The bed is taking care of it…
+ui.revival: "Revival: {min} min {s} s left"
+ui.enchant_hint: Drop a weapon, a tool or a piece of gear here.
+ui.enchant_max: "Maximum rarity: nothing more to gain."
+ui.enchant_cost: "Rarity: {from} -> {to}  ({count} {gem}, you have {have})"
+ui.sort_bag: Sort the bag (merges stacks, biggest first)
+ui.quick_stack: Store in nearby chests ({key})
+talent.max_rank: Maximum rank
+talent.tier: "Tier {tier}: {n} points in this tree"
+talent.requires: "Requires: {name}"
+talent.no_point: No free point (one every {n} levels)
+ui.skill_level: "{name}  lvl {level}"
+ui.skill_header: "{name}  ·  lvl {level}"
+ui.points: "Points: {n}"
+ui.respec_tip: Refunds every talent point of every skill.\nUses 1 orb of oblivion.
+ui.respec: Forget (orb of oblivion)
+talent.rank: Rank {rank}/{max}
+talent.current: "Current: {bonus}"
+talent.next: "Next rank: {bonus}"
+talent.learn: "Click: learn a rank"
+ui.search_tip: Search an item by name
+ui.chest_name_tip: "Chest name: Enter to confirm, Esc to cancel"
+act.summon: Summon the guardian
+act.share_map: Share the map
+act.sleep: Sleep
+act.toggle: "Activate: {name}"
+act.door: "Open or close: {name}"
+act.trade: "Trade: {name}"
+act.teleport: Teleport
+act.upgrade: Upgrade an item
+act.use: "Use: {name}"
+act.open: "Open: {name}"
+act.open_named: Open "{name}"
+stat.health: Max HP
+stat.armor: Armor
+stat.armor_value: "{n} (-{cut} % damage)"
+stat.mining: Mining speed
+stat.speed: Movement
+stat.regen: Regeneration
+stat.regen_value: +{n} HP/s
+stat.summon: Summons
+stat.crit: Critical hit
+stat.light: Light
+stat.light_value: +{n} tiles
+stat.ore: Double mined block
+stat.craft: Double craft
+stat.harvest: Double harvest
+stat.fishing: Fishing speed
+stat.meal_time: Meal duration
+ui.stats: Statistics
+ui.materials: "Materials:"
+slot.head: Head
+slot.chest: Chest
+slot.legs: Legs
+slot.feet: Feet
+slot.neck: Necklace
+slot.ring: Ring
+slot.offhand: Off hand
+slot.bag: Bag
+slot.pet: Pet
+slot.pet_gear: Pet accessory
+cmd.god: "god: infinite health, hunger stops dropping (toggle)"
+cmd.noclip: "noclip: go through walls and liquids (toggle)"
+cmd.speed: "speed <x>: speed × x (3 by default, 1 to reset)"
+cmd.heal: "heal: full health, hunger and mana"
+cmd.give: "give <item> [n]: give yourself an item"
+cmd.tp: "tp <x> <y> | tp boss <boss> | tp player <from> <to>: teleport (tiles)"
+cmd.spawn: "spawn <enemy|boss> [n]: spawn"
+cmd.killall: "killall: kill enemies within 20 tiles"
+cmd.reveal: "reveal: reveal the whole map (or restore the fog)"
+cmd.skill: "skill <skill> <level>: set a skill"
+cmd.help: "help: this list"
+cmd.host_only: Commands are for the host only.
+cmd.revealed: Map revealed (reveal again to restore the fog).
+cmd.fog: Fog restored.
+cmd.toggle: "{name}: {state}"
+cmd.on: on
+cmd.off: off
+cmd.speed_set: speed × {x}
+cmd.speed_usage: "usage: speed <x> (0.1 to 20)"
+cmd.healed: Full health, hunger and mana.
+cmd.unknown_item: "Unknown item: {id} (Tab to complete)"
+cmd.give_usage: "usage: give <item> [n]"
+cmd.at_arena: "In front of the arena: {name}"
+cmd.unknown_boss: "Unknown boss: {name}"
+cmd.teleported: Teleported to {x} {y}
+cmd.tp_usage: "usage: tp <x> <y> | tp boss <boss>"
+cmd.boss_here: "{name} is already here."
+cmd.boss_spawned: "{name} appears in its arena (tp boss {name})."
+cmd.unknown: "Unknown: {name} (Tab to complete)"
+cmd.spawn_usage: "usage: spawn <enemy|boss> [n] (1 to 50)"
+cmd.killed: "{n} enemy(ies) killed."
+cmd.skill_set: "{name}: level {level}"
+cmd.unknown_skill: "Unknown skill: {name}"
+cmd.skill_usage: "usage: skill <skill> <0 to {max}>"
+cmd.unknown_command: "Unknown command: {text} (help)"
+marker.home: Home
+marker.ore: Ore
+marker.danger: Danger
+marker.boss: Boss
+marker.star: Star
+marker.flag: Flag
+marker.portal: Portal
+marker.name_tip: Marker name ({n} characters at most)
+marker.shared: Shared (visible to everyone)
+marker.private: Private (only you)
+marker.pinned: Pinned
+marker.unpinned: Not pinned
+marker.author: Placed by {name}
+marker.title: Marker ({x}, {y})
+marker.shared_by: Shared, placed by {name}
+grip.upright: Blades, tools, slings
+grip.bow: Bows
+grip.gun: Firearms
+grip.staff: Staves and scepters
+grip.shield: Shields (off hand)
+grip.other: Other items
+boss.worm: The Gallery Wyrm
+boss.mother_spore: The Spore Mother
+boss.hydra: The Crystal Hydra
+boss.colossus: The Forge Colossus
+boss.spectral_king: The Spectral King
+boss.heart: The Awakened Heart
+boss.victory: "The Heart is defeated! The depths are free… and hard mode begins: stronger monsters, better loot, bosses to summon again."
+# Weapon abilities (ability.<id>, ability.<id>.text) and talents (talent.<id>)
+ability.whirlwind: Whirlwind
+ability.whirlwind.text: You spin for 2.5 s, hitting all around.
+ability.shockwave: Shockwave
+ability.shockwave.text: A wave hits in a cone in front of you.
+ability.slam: Seismic Slam
+ability.slam.text: "You strike the ground: everything around is hurt and slowed."
+ability.arrow_rain: Arrow Rain
+ability.arrow_rain.text: Three waves of arrows fall on the cursor.
+ability.pierce: Piercing Shot
+ability.pierce.text: A shot goes through every lined-up enemy.
+ability.volley: Volley
+ability.volley.text: Seven shots in a fan.
+ability.frost_nova: Frost Nova
+ability.frost_nova.text: Frost hurts and slows everything around you.
+ability.meteor: Meteor
+ability.meteor.text: A meteor crashes on the cursor one second later.
+ability.chain_lightning: Chain Lightning
+ability.chain_lightning.text: A bolt jumps across five enemies near the cursor.
+ability.rally: Rally
+ability.rally.text: Your creatures are refreshed (duration and hits).
+ability.horde: Horde
+ability.horde.text: Two more creatures, at once.
+ability.sanctuary: Sanctuary
+ability.sanctuary.text: A big heal around you.
+ability.divine_shield: Aegis
+ability.divine_shield.text: You and nearby allies take half damage for 5 s.
+talent.heavy_pick: Heavy Pick
+talent.rich_vein: Rich Vein
+talent.mole_eyes: Mole Eyes
+talent.stone_back: Stone Back
+talent.miner_stride: Miner's Stride
+talent.deep_breath: Breath of the Deep
+talent.quarry_build: Quarryman's Build
+talent.seismic_blow: Seismic Blow
+talent.brute_force: Brute Force
+talent.keen_edge: Keen Edge
+talent.thick_hide: Thick Hide
+talent.battle_vigor: Battle Vigor
+talent.bloodlust: Thirst for Battle
+talent.charge: Charge
+talent.heavy_hands: Heavy Hands
+talent.iron_will: Iron Will
+talent.steady_aim: Steady Aim
+talent.weak_spot: Weak Spot
+talent.light_feet: Light Feet
+talent.hunter_eye: Hunter's Eye
+talent.keep_distance: Keep Your Distance
+talent.quick_draw: Quick Draw
+talent.scout_lungs: Scout's Breath
+talent.marksman: Marksman
+talent.arcane_focus: Focus
+talent.mystic_flow: Mystic Flow
+talent.spark: Spark
+talent.rune_ward: Rune Ward
+talent.halo: Halo
+talent.mind_body: Body and Mind
+talent.haste: Haste
+talent.overcharge: Overcharge
+talent.tough: Tough
+talent.regrowth: Regrowth
+talent.bulwark: Bulwark
+talent.second_wind: Second Wind
+talent.big_appetite: Hearty Appetite
+talent.iron_gut: Iron Stomach
+talent.unyielding: Unyielding
+talent.vital_spark: Vital Spark
+talent.handy: Handy
+talent.smith: Smith
+talent.tinkerer: Tinkerer
+talent.workshop_lamp: Workshop Lamp
+talent.solid_work: Solid Work
+talent.nimble_fingers: Nimble Fingers
+talent.masterwork: Masterwork
+talent.tool_care: Tool Care
+talent.seasoned: Seasoned
+talent.hearty: Hearty
+talent.nourishing: Nourishing
+talent.spicy: Spicy
+talent.light_meal: Light Meal
+talent.chef_hat: Chef's Hat
+talent.slow_cooked: Slow Cooked
+talent.taster: Taster
+talent.sprinter: Sprinter
+talent.endurance: Endurance
+talent.dodge: Dodge
+talent.light_step: Light Step
+talent.pathfinder: Pathfinder
+talent.momentum: Momentum
+talent.big_lungs: Big Lungs
+talent.marathon: Marathon
+talent.green_thumb: Green Thumb
+talent.soil_sense: Soil Sense
+talent.picker: Picker
+talent.herbalist: Herbalist
+talent.grow_lamp: Grow Lamp
+talent.root_strength: Root Strength
+talent.bounty: Bounty
+talent.brambles: Brambles
+talent.patience: Patience
+talent.angler_arms: Angler's Arms
+talent.sea_legs: Sea Legs
+talent.fishing_lamp: Fishing Lantern
+talent.fish_feast: Fish Feast
+talent.strong_line: Strong Line
+talent.harpoon: Harpoon
+talent.calm_waters: Calm Waters
+talent.bond: Bond
+talent.command: Command
+talent.far_call: Far Call
+talent.pack_leader: Pack Leader
+talent.shared_life: Shared Life
+talent.guardian_aura: Guardian Aura
+talent.swift_bond: Swift Bond
+talent.soul_mend: Soul Mend
+talent.reinforced_charge: Reinforced Charge
+talent.demolition: Demolition
+talent.blast_shield: Blast Shield
+talent.short_fuse: Short Fuse
+talent.sapper: Sapper
+talent.powder_lungs: Powder Lungs
+talent.quick_throw: Quick Throw
+talent.aftershock: Aftershock
+talent.soothing_hands: Soothing Hands
+talent.inner_calm: Inner Calm
+talent.renewal: Renewal
+talent.blessed_skin: Blessed Skin
+talent.deep_reserve: Deep Reserve
+talent.vital_bond: Vital Bond
+talent.sanctuary: Sanctuary
+talent.guiding_light: Guiding Light
+item.fast_arm: Fast robotic arm
+item.portable_terminal: Portable local terminal
+item.portable_global_terminal: Portable global terminal
+item.ember_lynx: Ember lynx
+item.garden_mole: Garden mole
+item.glow_bat: Glow bat
+item.cuddle_bunny: Cuddle bunny
+item.pebble_golem: Pebble golem
+item.pet_collar: Bell collar
+item.pet_hat: Little hat
+item.pet_lantern: Pet lantern
+item.pet_treat: Pet biscuit
+item.golden_treat: Golden treat
+item.ember_egg: Ember lynx egg
+item.mole_egg: Garden mole egg
+item.bat_egg: Glow bat egg
+item.bunny_egg: Cuddle bunny egg
+item.golem_egg: Pebble golem egg
+item.incubator: Incubator
+item.nest: Nest
+item.pet_bed: Revival bed
+item.advanced_drill: Advanced drill
+item.speed_card: Speed card
+item.yield_card: Yield card
+dungeon.0: Larva Brood
+dungeon.1: Creeping Mold
+dungeon.2: Sunken City
+dungeon.3: Blazing Quarry
+dungeon.4: Catacombs
+settings.tab_gameplay: Gameplay
+settings.tab_graphics: Graphics
+settings.tab_audio: Audio
+settings.tab_interface: Interface
+menu.version: "Version: {v}"
+menu.close: Close
+difficulty.custom: Custom
+menu.world_settings: World settings
+menu.xp: "XP multiplier: ×{n}"
+menu.resources: "Resource multiplier: ×{n}"
+# Objectives and quests (src/quests.rs)
+action.journal: Journal
+ui.prospecting: Prospecting bench
+scan.arena: "Arena: {boss}"
+quest.journal: Journal
+quest.tab_main: Objectives
+quest.tab_trades: Trades
+quest.pin: Pin
+quest.unpin: Unpin
+quest.skip_tutorial: Skip the tutorial
+quest.all_done: Every guardian has fallen.
+quest.reward: "Reward: {reward}"
+quest.trade_done: Every quest of this trade is done.
+quest.completed: Objective complete
+quest.pin_step: "{quest}: {step}"
+quest.step.obtain: "Craft: {item}"
+quest.step.place: "Place: {item}"
+quest.step.find_arena: Find the arena
+quest.step.defeat: "Defeat: {boss}"
+quest.mine_dirt: Mine some dirt
+quest.gather_stone: Gather stone
+quest.craft_workbench: Craft a workbench
+quest.place_workbench: Place your workbench
+quest.craft_torches: Craft torches
+quest.place_torch: Place a torch
+quest.craft_furnace: Craft a furnace
+quest.place_furnace: Place your furnace
+quest.smelt_copper: Smelt copper
+quest.bake_bricks: Bake bricks
+quest.find_tin: Find tin
+quest.craft_smelter: Craft a smelter
+quest.place_smelter: Place your smelter
+quest.make_bronze: Make bronze
+quest.craft_pickaxe: Craft a copper pickaxe
+quest.craft_sword: Craft a copper sword
+quest.gather_jelly: Gather larva jelly
+quest.find_shards: Find guardian shards
+quest.craft_prospecting_bench: Craft a prospecting bench
+quest.place_prospecting_bench: Place your prospecting bench
+quest.craft_arena_scanner: Craft an arena scanner
+quest.boss_worm: The Gallery Worm
+quest.boss_worm.lore: A corrupted worm gnaws through the galleries. The old guardians never came back.
+quest.boss_mother_spore: The Spore Mother
+quest.boss_mother_spore.lore: At the heart of the fungal forest, a motionless queen smothers everything in spores.
+quest.boss_hydra: The Crystal Hydra
+quest.boss_hydra.lore: Beneath the frozen lakes, a hydra of a thousand reflections guards the way down.
+quest.boss_colossus: The Forge Colossus
+quest.boss_colossus.lore: The sunken forge still shakes under the steps of a colossus of molten metal.
+quest.boss_spectral_king: The Spectral King
+quest.boss_spectral_king.lore: In the necropolis, a fallen king commands the ghosts of his former guardians.
+quest.boss_heart: The Awakened Heart
+quest.boss_heart.lore: Deep below beats the Heart, the source of the corruption. It awaits those who defeated its five guardians.
+quest.mining_1: Mine copper
+quest.mining_2: Mine tin
+quest.mining_3: Mine iron
+quest.mining_4: Mine silver
+quest.mining_5: Mine cobalt
+quest.melee_1: Deal melee damage
+quest.melee_2: Deal a lot of melee damage
+quest.melee_3: Become a feared blade
+quest.melee_4: Become a weapon master
+quest.melee_5: Become a melee legend
+quest.ranged_1: Deal ranged damage
+quest.ranged_2: Deal a lot of ranged damage
+quest.ranged_3: Become a feared shooter
+quest.ranged_4: Become a sharpshooter
+quest.ranged_5: Become a shooting legend
+quest.magic_1: Deal magic damage
+quest.magic_2: Deal a lot of magic damage
+quest.magic_3: Become a feared mage
+quest.magic_4: Become an archmage
+quest.magic_5: Become a legend of magic
+quest.vitality_1: Take some hits
+quest.vitality_2: Take a lot of hits
+quest.vitality_3: Hold firm under blows
+quest.vitality_4: Become a rock
+quest.vitality_5: Become unbreakable
+quest.crafting_1: Craft items
+quest.crafting_2: Craft a lot of items
+quest.crafting_3: Become a craftsman
+quest.crafting_4: Become a master craftsman
+quest.crafting_5: Become a crafting legend
+quest.cooking_1: Cook dishes
+quest.cooking_2: Cook a lot of dishes
+quest.cooking_3: Become a cook
+quest.cooking_4: Become a chef
+quest.cooking_5: Become a cooking legend
+quest.running_1: Travel some tiles
+quest.running_2: Travel a lot of tiles
+quest.running_3: Become an explorer
+quest.running_4: Become a great traveller
+quest.running_5: Roam the depths far and wide
+quest.gardening_1: Harvest earth bulbs
+quest.gardening_2: Harvest moon caps
+quest.gardening_3: Harvest frost berries
+quest.gardening_4: Harvest ember peppers
+quest.gardening_5: Harvest ghost blooms
+quest.fishing_1: Catch gallery gudgeons
+quest.fishing_2: Catch fungal eels
+quest.fishing_3: Catch crystal trout
+quest.fishing_4: Catch ember fish
+quest.fishing_5: Catch spectral rays
+quest.summoning_1: Let your creatures fight
+quest.summoning_2: Let your creatures fight a lot
+quest.summoning_3: Become a summoner
+quest.summoning_4: Become a master summoner
+quest.summoning_5: Become a summoning legend
+quest.explosives_1: Blow things up
+quest.explosives_2: Blow a lot of things up
+quest.explosives_3: Become a blaster
+quest.explosives_4: Become a demolisher
+quest.explosives_5: Become an explosives legend
+quest.healing_1: Heal wounds
+quest.healing_2: Heal a lot of wounds
+quest.healing_3: Become a healer
+quest.healing_4: Become a great healer
+quest.healing_5: Become a healing legend
+item.prospecting_bench: Prospecting bench
+item.worm_scanner: Worm arena scanner
+item.spore_scanner: Spore Mother arena scanner
+item.hydra_scanner: Hydra arena scanner
+item.colossus_scanner: Colossus arena scanner
+item.king_scanner: Spectral King arena scanner
+item.heart_scanner: Heart arena scanner
+# Sauvegardes d'une version plus récente
+character.too_new: This character comes from a newer version of the game. Update the game or pick another name
+menu.world_too_new: "\"{name}\" comes from a newer version of the game. Update the game to open it"
+# Recettes découvertes
+menu.all_recipes: "All recipes visible: {value}"
+pause.all_recipes: "All recipes: {value}"
+level.up: "Level {n}!"
+level.short: "Lv {n}"
+level.name: "{name} (Lv {n})"
+hud.level: "XP {n} / {max}"
+hud.level_max: "Max level"
+cmd.level: "level <level>: set the character level"
+cmd.level_set: "Level {level}"
+cmd.level_usage: "usage: level <1 to {max}>"
+item.golden: "Golden {name}"
+item.temper_core: Tempered core
+tip.reinforced: "Reinforced: +10%"
+ui.reinforce: "Reinforce {name} (1 {material}, you have {have})"
+placeable.splitter: Splitter
+item.splitter: Splitter
+placeable.underground: Underground belt
+item.underground_belt: Underground belt
+placeable.recycler: Recycler
+item.recycler: Recycler
+item.flute: Reed flute
+item.drum: Drum
+item.zither: Zither
+tip.instrument: "Keys 1 to 8: play a note"
+placeable.fence: Fence
+item.fence: Fence
+placeable.fence_gate: Fence gate
+item.fence_gate: Fence gate
+item.milk: Milk
+item.boat: Boat
+item.abyss_perch: Abyss perch
+item.shadow_carp: Shadow carp
+item.glow_catfish: Glowing catfish
+item.abyss_shard: Abyss shard
+item.abyss_amulet: Abyss amulet
+pause.hard_mode: "Hard mode: {value}"
+menu.world_unreadable: "The world “{name}” could not be read: nothing was overwritten (a .bak copy is kept in the worlds folder)."
+placeable.peddler: Peddler
+placeable.herbalist: Herbalist
+placeable.smith: Blacksmith
+cmd.clearinventory: "clearinventory [player]: empty your inventory, or a player's"
+cmd.cleared: Inventory emptied.
+cmd.cleared_player: "{name}'s inventory emptied."
+cmd.unknown_player: "No player named “{name}”."
+action.drop: Drop held item
+settings.tab_controls: Controls
+settings.world_host_only: "World options (PvP, peaceful, recipes, hard mode): in game, for the host."
+settings.press_button: Press a button…
+settings.left_stick: Left stick
+pad.up: D-pad up
+pad.down: D-pad down
+pad.left: D-pad left
+pad.right: D-pad right
+item.log: Log
+item.log_sapling: Tree sapling
+item.wooden_pickaxe: Wooden pickaxe
+item.wooden_sword: Wooden sword
+item.wooden_bow: Wooden bow
+quest.craft_wooden_pickaxe: Craft a wooden pickaxe
+placeable.fallen_log: Wood
+placeable.root_log: Mother stump
+item.root_log: Mother stump
+quest.gather_logs: Gather logs (hit the wood growing around a mother stump)
+mining.too_hard: "Too hard ({have} / {need})"
+menu.test_world: Test world (dev)
+ui.recipe_model: "Put the item to craft in the last slot (the model is not used up)."
+settings.dev_light: "Light (dev): {value}"
+settings.dev_light_auto: Auto

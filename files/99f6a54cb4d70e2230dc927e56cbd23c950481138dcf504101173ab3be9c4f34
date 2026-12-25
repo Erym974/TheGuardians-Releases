@@ -1,0 +1,80 @@
+// Ennemis. id : clé stable (utilisée par les boss pour invoquer des renforts).
+// biome : où il apparaît naturellement (1 = Galeries Oubliées, 2 = Forêt Fongique…), 0 = seulement invoqué par un boss.
+// speed en px/s, size en px, drops : (objet, quantité, chance 0..1).
+[
+    (id: "larva", sprite: "textures/larva.png", biome: 1, size: 12.0, health: 20.0, damage: 6.0, speed: 40.0,
+     drops: [("ancient_coin", 1, 0.25), ("larva_jelly", 1, 0.6)]),
+    (id: "crawler", sprite: "textures/crawler.png", biome: 1, size: 14.0, health: 35.0, damage: 10.0, speed: 75.0,
+     drops: [("ancient_coin", 1, 0.25), ("guardian_shard", 1, 0.35), ("larva_jelly", 1, 0.3)]),
+    // Mini-boss : un par anneau, rare, plus gros et plus fort, avec son butin (un bijou du biome garanti).
+    (id: "larva_queen", sprite: "textures/larva.png", biome: 1, size: 14.0, health: 220.0, damage: 12.0, speed: 34.0,
+     elite: Some("Larve reine"), model: Some("larva"), scale: 2.4,
+     drops: [("amber_necklace", 1, 1.0), ("ancient_coin", 10, 1.0), ("larva_jelly", 4, 1.0), ("temper_core", 1, 1.0)]),
+    (id: "old_redcap", sprite: "textures/shroomling.png", biome: 2, size: 16.0, health: 600.0, damage: 24.0, speed: 42.0,
+     elite: Some("Vieux Chapeau-Rouge"), model: Some("shroomling"), scale: 2.2,
+     drops: [("emerald_ring", 1, 1.0), ("ancient_coin", 15, 1.0), ("spore_cap", 4, 1.0), ("temper_core", 1, 1.0)]),
+    (id: "prism_crab", sprite: "textures/crystal_crab.png", biome: 3, size: 16.0, health: 1100.0, damage: 40.0, speed: 48.0,
+     elite: Some("Crabe-prisme"), model: Some("crystal_crab"), scale: 2.2, projectile_immune: true,
+     drops: [("sapphire_necklace", 1, 1.0), ("ancient_coin", 20, 1.0), ("prism_eye", 3, 1.0), ("temper_core", 1, 1.0)]),
+    (id: "sentinel_automaton", sprite: "textures/automaton.png", biome: 4, size: 18.0, health: 1700.0, damage: 58.0, speed: 40.0,
+     elite: Some("Automate sentinelle"), model: Some("automaton"), scale: 2.0, damage_taken: 0.6,
+     drops: [("ruby_ring", 1, 1.0), ("ancient_coin", 25, 1.0), ("gear", 4, 1.0), ("temper_core", 1, 1.0)]),
+    // Monstres des variantes (biomes en secteurs) : `sub` = seulement là, plus fréquents.
+    (id: "rust_beetle", sprite: "textures/crawler.png", biome: 1, size: 14.0, health: 40.0, damage: 10.0, speed: 70.0, sub: true,
+     drops: [("ancient_coin", 1, 0.25), ("root", 2, 0.6)]),
+    (id: "vine_lizard", sprite: "textures/salamander.png", biome: 2, size: 14.0, health: 65.0, damage: 15.0, speed: 85.0, sub: true,
+     drops: [("ancient_coin", 1, 0.25), ("mycelium", 2, 0.5), ("earth_bulb", 1, 0.3)]),
+    (id: "reef_crab", sprite: "textures/crystal_crab.png", biome: 3, size: 14.0, health: 130.0, damage: 24.0, speed: 60.0, sub: true,
+     drops: [("ancient_coin", 1, 0.25), ("crystal_trout", 1, 0.4), ("crystal_shard", 1, 0.4)]),
+    (id: "dune_lizard", sprite: "textures/salamander.png", biome: 4, size: 14.0, health: 160.0, damage: 34.0, speed: 105.0, sub: true,
+     drops: [("ancient_coin", 1, 0.25), ("ember", 1, 0.5), ("basalt", 2, 0.4)]),
+    (id: "shroomling", sprite: "textures/shroomling.png", biome: 2, size: 14.0, health: 70.0, damage: 15.0, speed: 50.0,
+     drops: [("ancient_coin", 1, 0.25), ("spore_cap", 1, 0.6), ("toxic_gland", 1, 0.2)]),
+    (id: "spore_flyer", sprite: "textures/spore_flyer.png", biome: 2, size: 14.0, health: 40.0, damage: 13.0, speed: 95.0,
+     drops: [("ancient_coin", 1, 0.25), ("toxic_gland", 1, 0.45)]),
+    (id: "sporeling", sprite: "textures/sporeling.png", biome: 0, size: 10.0, health: 25.0, damage: 8.0, speed: 85.0,
+     drops: [("ancient_coin", 1, 0.25), ("spore_cap", 1, 0.2)]),
+    // Biome 3 : Lacs de Cristal (le crabe brise les projectiles : il faut le frapper au corps à corps).
+    (id: "crystal_crab", sprite: "textures/crystal_crab.png", biome: 3, size: 14.0, health: 140.0, damage: 26.0, speed: 55.0,
+     projectile_immune: true, drops: [("ancient_coin", 1, 0.25), ("crystal_shard", 1, 0.5), ("prism_eye", 1, 0.25)]),
+    (id: "crystal_wisp", sprite: "textures/crystal_wisp.png", biome: 3, size: 12.0, health: 80.0, damage: 24.0, speed: 110.0,
+     drops: [("ancient_coin", 1, 0.25), ("prism_eye", 1, 0.4)]),
+    // Biome 4 : Forge Engloutie (l'automate est blindé).
+    (id: "automaton", sprite: "textures/automaton.png", biome: 4, size: 16.0, health: 220.0, damage: 38.0, speed: 45.0,
+     damage_taken: 0.5, drops: [("ancient_coin", 1, 0.25), ("gear", 1, 0.5)]),
+    (id: "salamander", sprite: "textures/salamander.png", biome: 4, size: 14.0, health: 150.0, damage: 36.0, speed: 100.0,
+     drops: [("ancient_coin", 1, 0.25), ("ember", 1, 0.5)]),
+    // Biome 5 : Nécropole (le spectre se téléporte près de sa proie).
+    (id: "specter", sprite: "textures/specter.png", biome: 5, size: 14.0, health: 220.0, damage: 55.0, speed: 70.0,
+     blink: true, drops: [("ancient_coin", 1, 0.25), ("ectoplasm", 1, 0.5)]),
+    (id: "skeleton_guard", sprite: "textures/skeleton_guard.png", biome: 5, size: 14.0, health: 380.0, damage: 60.0, speed: 60.0,
+     damage_taken: 0.7, drops: [("ancient_coin", 1, 0.25), ("bone_dust", 1, 0.5)]),
+    // Anneau du Cœur.
+    (id: "core_spawn", sprite: "textures/core_spawn.png", biome: 6, size: 16.0, health: 300.0, damage: 70.0, speed: 90.0,
+     drops: [("ancient_coin", 1, 0.25), ("core_stone", 1, 0.5)]),
+    // Animaux paisibles (`passive`) : ils n'attaquent pas et fuient quand on les frappe ; réapparition lente.
+    // Élevage : nourris avec un objet de `feed` (F), ils sont apprivoisés et donnent `produce` (husbandry.rs).
+    // biome 0 : partout (pour eux seulement).
+    (id: "cow", sprite: "textures/larva.png", biome: 0, size: 16.0, health: 40.0, damage: 0.0, speed: 40.0, passive: true,
+     feed: ["carrot", "earth_bulb"], produce: Some(("milk", 1)),
+     drops: [("raw_meat", 2, 1.0), ("leather", 1, 0.7)]),
+    (id: "hen", sprite: "textures/larva.png", biome: 0, size: 10.0, health: 15.0, damage: 0.0, speed: 50.0, passive: true,
+     feed: ["bulb_seed", "carrot_seed", "tomato_seed"], produce: Some(("chicken_egg", 1)),
+     drops: [("chicken_egg", 2, 0.9), ("raw_meat", 1, 0.5)]),
+    (id: "burrow_mole", sprite: "textures/larva.png", biome: 1, size: 10.0, health: 20.0, damage: 0.0, speed: 45.0, passive: true,
+     drops: [("raw_meat", 1, 1.0), ("leather", 1, 0.4)]),
+    (id: "moss_stag", sprite: "textures/larva.png", biome: 2, size: 16.0, health: 60.0, damage: 0.0, speed: 60.0, passive: true,
+     feed: ["moon_cap", "frost_berry"], produce: Some(("leather", 1)),
+     drops: [("raw_meat", 2, 1.0), ("leather", 2, 0.8), ("spore_cap", 1, 0.3)]),
+    (id: "glass_snail", sprite: "textures/larva.png", biome: 3, size: 12.0, health: 80.0, damage: 0.0, speed: 25.0, passive: true,
+     drops: [("raw_meat", 1, 1.0), ("crystal_shard", 1, 0.4)]),
+    (id: "cinder_boar", sprite: "textures/larva.png", biome: 4, size: 16.0, health: 120.0, damage: 0.0, speed: 55.0, passive: true,
+     drops: [("raw_meat", 3, 1.0), ("leather", 2, 0.8)]),
+    (id: "pale_hare", sprite: "textures/larva.png", biome: 5, size: 10.0, health: 60.0, damage: 0.0, speed: 75.0, passive: true,
+     drops: [("raw_meat", 1, 1.0), ("leather", 1, 0.6), ("ectoplasm", 1, 0.2)]),
+    (id: "deep_goat", sprite: "textures/larva.png", biome: 6, size: 14.0, health: 160.0, damage: 0.0, speed: 60.0, passive: true,
+     drops: [("raw_meat", 2, 1.0), ("leather", 2, 0.8), ("chicken_egg", 1, 0.3)]),
+    // Invoqué par le Roi Spectral et le Cœur : même apparence que le Roi.
+    (id: "spectral_clone", sprite: "textures/king.png", biome: 0, size: 14.0, health: 120.0, damage: 45.0, speed: 80.0,
+     drops: [("ancient_coin", 1, 0.25), ]),
+]

@@ -1,0 +1,57 @@
+// Choix offerts à la création du personnage. Chaque style est (nom affiché, modèle) : le modèle est une
+// couche de assets/models/<modèle>.vox, générée par tools/gen_vox.py, que le jeu teint à la couleur choisie.
+// Les couleurs sont en sRGB (0 à 255). L'ordre compte : une sauvegarde retient l'indice de chaque choix,
+// on ajoute donc les nouveaux choix à la fin.
+(
+    hair: [
+        ("Courte", "hair_short"),
+        ("Longue", "hair_long"),
+        ("Queue", "hair_tail"),
+        ("Hérissée", "hair_spiky"),
+    ],
+    // Barbes, de la couleur des cheveux ; la première n'ajoute rien.
+    beards: [
+        ("Aucune", ""),
+        ("Bouc", "beard_goatee"),
+        ("Collier", "beard_short"),
+        ("Moustache", "beard_mustache"),
+        ("Grande barbe", "beard_big"),
+        ("Tressée", "beard_braided"),
+    ],
+    hair_colors: [
+        (90, 58, 34),
+        (72, 56, 50),
+        (200, 150, 80),
+        (170, 70, 40),
+        (225, 220, 205),
+        (90, 120, 200),
+    ],
+    skins: [
+        (245, 205, 170),
+        (215, 160, 120),
+        (160, 110, 75),
+        (100, 68, 48),
+    ],
+    tops: [
+        ("Tunique", "top_tunic"),
+        ("Veste", "top_jacket"),
+        ("Gilet", "top_vest"),
+        ("Capuche", "top_hoodie"),
+    ],
+    bottoms: [
+        ("Pantalon", "bottom_pants"),
+        ("Short", "bottom_shorts"),
+        ("Jupe", "bottom_skirt"),
+    ],
+    // Couleurs des hauts et des bas.
+    clothes: [
+        (80, 140, 230),
+        (210, 70, 60),
+        (90, 170, 90),
+        (235, 190, 70),
+        (150, 90, 200),
+        (70, 80, 110),
+        (230, 230, 225),
+        (140, 95, 60),
+    ],
+)
