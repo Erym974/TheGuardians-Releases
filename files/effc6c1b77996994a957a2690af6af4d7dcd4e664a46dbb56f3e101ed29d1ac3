@@ -1,0 +1,45 @@
+// Réglages du rendu voxel. Changer `voxels_per_tile` demande de relancer `python tools/gen_vox.py`
+// (les modèles sont générés à cette finesse) ; tout le reste se règle ici, sans recompiler.
+(
+    // Voxels sur le côté d'une tuile (8 = un mur fait 8×8×8 voxels). Essayé : 6, 8, 12.
+    voxels_per_tile: 8,
+    // Finesse des créatures (joueur, monstres, boss), lue par tools/gen_vox.py : 32 = un personnage d'environ
+    // 42 voxels de haut. Au-delà, un voxel fait moins d'un pixel au zoom normal. Changer : relancer le script.
+    creature_voxels_per_tile: 32,
+    // Hauteur des murs, en tuiles.
+    wall_height: 1.5,
+    // Inclinaison de la caméra sous l'horizon, en degrés (90 = vue de dessus).
+    camera_pitch: 54.0,
+    // Vue orthographique : toutes les tuiles ont la même taille à l'écran (grille lisible).
+    // false = perspective, avec ce champ de vision vertical (en degrés).
+    orthographic: true,
+    camera_fov: 20.0,
+    // Tuiles visibles en largeur à l'écran au zoom 2 (le zoom 3 rapproche d'un tiers).
+    tiles_across: 30.0,
+    // Rayon (en chunks) autour de la caméra où le terrain est maillé.
+    mesh_radius: 2,
+    // Lumière d'ambiance et soleil doux qui dessine le volume des blocs. La carte de lumière (light_*) décide ensuite
+    // de ce qu'on voit : ici, une case en pleine lumière doit montrer ses couleurs telles que dessinées.
+    ambient: 0.7,
+    sun: 0.35,
+    // Torches (et lampes, fours allumés, autels) : intensité en lumens, portée en tuiles, couleur chaude.
+    torch_intensity: 4.5e7,
+    torch_range: 10.0,
+    torch_color: (255, 170, 90),
+    // Petite lueur neutre portée par chaque joueur : le sol autour de lui n'est jamais noir (≈ 2 tuiles
+    // nettes), sans remplacer une torche.
+    player_intensity: 1.8e7,
+    player_range: 4.5,
+    player_color: (225, 228, 240),
+    // Carte de lumière, la vraie lumière du jeu : chaque source éclaire en plein jusqu'à `plateau` tuiles, puis
+    // s'éteint en fondu jusqu'à `radius` ; les murs l'arrêtent ; les couleurs s'additionnent (plafonnées).
+    light_torch: (radius: 9.0, plateau: 4.0, color: (255, 222, 180)),
+    light_player: (radius: 3.0, plateau: 1.5, color: (255, 240, 220)),
+    light_lamp: (radius: 8.0, plateau: 4.5, color: (255, 255, 255)),
+    // Rendu final : exposition (0 = neutre), saturation (1 = telle que dessinée), coins sombres (0 = aucun).
+    exposure: 1.0,
+    saturation: 1.1,
+    vignette: 0.15,
+    // Opacité du noir hors de toute lumière (1 = noir complet ; 0,99 = 1 % de lumière, à peine devinable).
+    darkness: 0.99,
+)
